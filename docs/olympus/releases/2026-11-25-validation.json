@@ -1,7 +1,7 @@
 {
   "schema_version": "olympus-validation/1",
   "recorded_at": "2026-11-25T07:25:57.258033+00:00",
-  "manifest_sha256": "093894f807b09e3d36ac09fd549a97b10344b19e7e58d2ebc61b943575d9ba0e",
+  "manifest_sha256": "1f8d0eb461924b4ff8cec09fb6c2489d1350eb0dce9692236c05fe41bdec9403",
   "commands": [
     {
       "command": [
@@ -78,5 +78,43 @@
     "exit_code": 2,
     "interpretation": "Markdown hard-break spaces in frozen worker reports and an original handbook trailing blank line are retained to preserve exact reported bytes. No code whitespace defect was identified.",
     "output": "docs/olympus/archive/2026-11-25/recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md:381: new blank line at EOF.\ndocs/olympus/methods/methods-review.md:3: trailing whitespace.\n+Version: 0.1.0-candidate  \ndocs/olympus/methods/methods-review.md:4: trailing whitespace.\n+Prepared: 2026-11-25, 01:46 EST / 06:46 UTC  \ndocs/olympus/methods/methods-review.md:5: trailing whitespace.\n+Owner: methods_sources workstream; root owns integration and publication.  \ndocs/olympus/methods/methods-review.md:39: trailing whitespace.\n+**Outputs:** coverage manifest, source register, release-precedence table and gap queue.  \ndocs/olympus/methods/methods-review.md:40: trailing whitespace.\n+**Gate:** every claimed recovered artifact has a readable path/ref and receipt; all known missing items have explicit status and next action. Coverage denominators refer to the known inventory only.  \ndocs/olympus/methods/methods-review.md:51: trailing whitespace.\n+**Outputs:** claim review decisions, rejected-join register, corrections and a narrowly scoped accepted-subset manifest.  \ndocs/olympus/methods/methods-review.md:52: trailing whitespace.\n+**Gate:** no unreviewed assertion acquires factual-graph eligibility; subset acceptance changes only the reviewed scope.  \ndocs/olympus/methods/methods-review.md:63: trailing whitespace.\n+**Outputs:** integrated archive, versioned skill/role files, measured exercise results, activity snapshot, release checkpoint and remote verification.  \ndocs/olympus/methods/methods-review.md:64: trailing whitespace.\n+**Gate:** report only states with observed receipts; an unresolved blocker has a precise next action.  \ndocs/olympus/methods/scope-review.md:3: trailing whitespace.\n+Version: 0.1.0  \ndocs/olympus/methods/scope-review.md:4: trailing whitespace.\n+Observed: 2026-11-25, 01:53 EST / 06:53 UTC  \ndocs/olympus/methods/scope-review.md:5: trailing whitespace.\n+Reviewer: methods_sources; integration owner: root.  \ndocs/olympus/rounds/round-02/exercise-archive/result.md:3: trailing whitespace.\n+**Prepared:** 2026-11-25T07:01:38Z  \ndocs/olympus/rounds/round-02/exercise-archive/result.md:4: trailing whitespace.\n+**Scope:** The five files in the supplied archive exercise packet only.  \ndocs/olympus/rounds/round-03/integration-review.md:3: trailing whitespace.\n+Reviewed at: 2026-11-25T07:16:39.495628+00:00  \ndocs/olympus/rounds/round-03/integration-review.md:4: trailing whitespace.\n+Reviewer: `/root/archive_audit`  \ndocs/olympus/rounds/round-03/integration-review.md:5: trailing whitespace.\n+Integration owner: root  \n"
+  },
+  "previous_manifest_sha256": "093894f807b09e3d36ac09fd549a97b10344b19e7e58d2ebc61b943575d9ba0e",
+  "final_checkpoint_validation": {
+    "recorded_at": "2026-11-25T07:34:36.401558+00:00",
+    "commands": [
+      {
+        "command": [
+          "python3",
+          "scripts/olympus/build_manifest.py"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"written\": \"docs/olympus/archive-manifest.json\", \"artifact_count\": 113, \"source_count\": 114}\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "python3",
+          "scripts/olympus/validate_archive.py",
+          "docs/olympus/archive-manifest.json",
+          "--root",
+          "."
+        ],
+        "exit_code": 0,
+        "stdout": "{\n  \"counts\": {\n    \"artifacts\": 113,\n    \"claims\": 0,\n    \"rounds\": 0,\n    \"sources\": 114\n  },\n  \"errors\": [],\n  \"ok\": true,\n  \"scope\": \"Structural integrity only; no source-truth, rights, independence, or deployment certification.\",\n  \"verified_files\": 113\n}\n",
+        "stderr": ""
+      },
+      {
+        "command": [
+          "python3",
+          "scripts/olympus/build_manifest.py",
+          "--check"
+        ],
+        "exit_code": 0,
+        "stdout": "{\"artifact_count\": 113, \"mode\": \"check\", \"source_count\": 114, \"valid\": true}\n",
+        "stderr": ""
+      }
+    ],
+    "scope": "Status/report and delivery-receipt updates after verified content publication. Code, imported source bytes and frozen exercises remain unchanged; 37 prior local tests and successful exact-content CI are preserved separately."
   }
 }

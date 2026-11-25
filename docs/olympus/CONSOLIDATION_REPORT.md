@@ -4,7 +4,7 @@ Version 1.0.0 · 25 November 2026 · Integration owner: root
 
 ## Outcome and exact scope
 
-This release consolidates the recoverable Olympus project record into the existing `occult-kranti/india-corporate-intelligence` repository. It preserves research checkpoints, case capsules, cited-source trails, historical designs, artifact hashes, source limitations, reusable agent contracts and two versioned skills. The [dated delivery receipt](releases/2026-11-25-release.json) is authoritative for the eventual GitHub push and CI result. A prepared document is not a push receipt.
+This release consolidates the recoverable Olympus project record into the existing `occult-kranti/india-corporate-intelligence` repository. It preserves research checkpoints, case capsules, cited-source trails, historical designs, artifact hashes, source limitations, reusable agent contracts and two versioned skills. The [dated delivery receipt](releases/2026-11-25-release.json) records the verified GitHub content commit and successful archive CI result. A later checkpoint commit records those observations; the receipt preserves the exact commit it checked.
 
 The recovery accounts for **33 supplied or recovered input files**: thirteen attached project documents and twenty additional artifacts. **Twenty-five are exported byte-for-byte, seven have only private Project/chat locators removed, and one private timeline is represented by a minimal metadata receipt.** The thirty-two exported files are neither thirty-two full conversations nor thirty-two newly verified primary documents. Forty private locator occurrences were removed from seven documents. Original hashes and exported hashes remain separate in [input provenance](archive/2026-11-25/input-provenance.json).
 
@@ -58,7 +58,7 @@ Source 04 supersedes earlier deployment-pending status. Sources 06–11 then upd
 
 The current remote baseline was separately checked at source head **`0d28d3c52dbf03cf64c0930ddcc3039a8e99579d`**. Its [CI run](https://github.com/occult-kranti/india-corporate-intelligence/actions/runs/39098126887) succeeded, while [Deploy](https://github.com/occult-kranti/india-corporate-intelligence/actions/runs/39098126888) failed at **Full spatial registry and browser review gates**; publication was skipped. The observed Pages head was **`e86ce3137369c2e7671fd21e72ad45fa196fad16`**, recording deployment of source `dcf0ba6ea10f6e49734fb14be8b6aef5103b020d`. [Remote baseline receipt](archive/2026-11-25/remote-baseline-receipt.json).
 
-This is a pre-existing deployment gap. The archive is prepared on **`research/olympus-archive-2026-11-25`**. Its archive workflow does not publish Pages. No live-site parity, hardware WebGL behavior or audible narration check is claimed by this task. The existing rectangular felt world, semantic zoom, readers, manual narration and registry are preserved.
+This is a pre-existing deployment gap. The archive is published on **`research/olympus-archive-2026-11-25`**. Its archive workflow does not publish Pages. No live-site parity, hardware WebGL behavior or audible narration check is claimed by this task. The existing rectangular felt world, semantic zoom, readers, manual narration and registry are preserved.
 
 ## Privacy, source rights and selected corpus holds
 

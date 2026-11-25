@@ -1,6 +1,6 @@
 # Olympus task and activity desk
 
-Snapshot: 2026-11-25T02:23:49-05:00 (America/New_York); 2026-11-25T07:23:49+00:00 UTC. Integration owner: root. This desk is a recorded snapshot, not live telemetry.
+Snapshot: 2026-11-25T02:34:36-05:00 (America/New_York); 2026-11-25T07:34:36+00:00 UTC. Integration owner: root. This desk is a recorded snapshot, not live telemetry.
 
 | Task | Observed state | Evidence receipt | Next action / blocker |
 |---|---|---|---|
@@ -14,7 +14,7 @@ Snapshot: 2026-11-25T02:23:49-05:00 (America/New_York); 2026-11-25T07:23:49+00:0
 | Skills | Two final v1.0.0 skills saved; active paths and bytes verified | [Installation](skills/installation-receipt.json) | Further revisions require an observed limitation and prospective exercise |
 | Measured exercises | 37 structural tests; 2 fresh-context tasks; 12 observed criteria | [Exercise review](rounds/round-02/exercise-review.json) | Final narrow wording amendments not freshly forward-tested |
 | Integration review | Qualified acceptance; frozen-output locator mapping added | [Review](rounds/round-03/integration-review.md), exercise README maps | Retain review independence/scope limits |
-| Archive delivery | Prepared on `research/olympus-archive-2026-11-25`; exact push/CI state in linked receipt | [Release](releases/2026-11-25-release.json), [validation](releases/2026-11-25-validation.json) | Verify remote commit and workflow outcome before reporting delivery |
+| Archive delivery | Pushed to `research/olympus-archive-2026-11-25`; complete remote tree verified; content CI passed | [Release](releases/2026-11-25-release.json), [validation](releases/2026-11-25-validation.json) | Content commit `24dd21d` and successful run 45568850725 are recorded; later checkpoint commits retain their own CI scope |
 | Existing website | Source CI succeeded; latest default-branch Deploy failed and publication skipped | [Remote baseline](archive/2026-11-25/remote-baseline-receipt.json) | Separate exact-source spatial/browser diagnosis; no website deploy in archive task |
 
 ## Next three bounded goals

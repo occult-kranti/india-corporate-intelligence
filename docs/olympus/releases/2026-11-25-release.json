@@ -1,11 +1,70 @@
 {
   "schema_version": "olympus-delivery/1",
-  "recorded_at": "2026-11-25T07:23:49.712393+00:00",
+  "recorded_at": "2026-11-25T07:33:23.264Z",
   "repository": "occult-kranti/india-corporate-intelligence",
   "branch": "research/olympus-archive-2026-11-25",
-  "state": "prepared_not_yet_pushed",
-  "verified_remote_commit": null,
-  "archive_ci": null,
+  "state": "pushed_and_remote_tree_verified",
+  "verified_content_commit": "24dd21dff4125de394e0466db3d0a791ebfe7516",
+  "verified_content_tree": "eeffc5380c64678c9cd6720ea0f6bca40327e33a",
+  "baseline_commit": "0d28d3c52dbf03cf64c0930ddcc3039a8e99579d",
+  "branch_url": "https://github.com/occult-kranti/india-corporate-intelligence/tree/research/olympus-archive-2026-11-25",
+  "commit_url": "https://github.com/occult-kranti/india-corporate-intelligence/commit/24dd21dff4125de394e0466db3d0a791ebfe7516",
+  "publication_method": "Authenticated GitHub Git-data APIs; remote tree SHA exactly matched the locally tested tree, then the branch was fetched and compared with zero file differences.",
+  "added_files": 116,
+  "modified_preexisting_files": 0,
+  "removed_preexisting_files": 0,
+  "manifest_files": 113,
+  "remote_verification": {
+    "branch_ref_read": true,
+    "full_tree_sha_matches_local": true,
+    "git_fetch_received_commit": true,
+    "git_diff_local_vs_remote_exit_code": 0,
+    "remote_blob_hashes_verified_for_large_files": true
+  },
+  "archive_ci": {
+    "id": 45568850725,
+    "name": "Olympus archive",
+    "head_sha": "24dd21dff4125de394e0466db3d0a791ebfe7516",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/occult-kranti/india-corporate-intelligence/actions/runs/45568850725",
+    "run_attempt": 1,
+    "created_at": "2026-11-25T07:31:49Z",
+    "updated_at": "2026-11-25T07:32:15Z"
+  },
+  "coverage": {
+    "known_inputs": 33,
+    "exact_byte_exports": 25,
+    "redacted_exports": 7,
+    "held_metadata_only": 1,
+    "private_locator_removals": 40,
+    "named_workspaces": 29,
+    "known_historical_chat_locators": 28,
+    "complete_transcripts": 0,
+    "historical_cited_public_urls": 73,
+    "primary_methods_documents": 8,
+    "methods_source_families": 5
+  },
+  "skills": {
+    "installed": 2,
+    "version": "1.0.0",
+    "receipt": "docs/olympus/skills/installation-receipt.json"
+  },
+  "measured_exercises": {
+    "structural_tests_passed": 37,
+    "fresh_context_tasks": 2,
+    "observed_rubric_criteria": 12,
+    "tested_skill_version": "0.1.0-candidate",
+    "final_wording_amendments_forward_retested": false
+  },
+  "limits": [
+    "This receipt verifies the content commit named above; a later checkpoint commit records it and may add status-only documentation. Use GitHub Actions for that later commit's live result.",
+    "No complete Project-chat export was available. Twenty-nine named workspaces are an attachment-derived inventory, not proof of the whole conversation universe.",
+    "Eight Ellison paths remain absent from the inspected source-branch trees; hash references are not recovered packet bytes.",
+    "The real private timeline's substantive bytes were not republished. Prior remote presence does not lift its holds.",
+    "Historical underlying case-source reviews were not rerun; no new empirical graph claims are admitted."
+  ],
   "website_deployment_attempted": false,
-  "scope_limit": "Remote receipt will be updated only after the actual push and verification."
+  "website_baseline_receipt": "docs/olympus/archive/2026-11-25/remote-baseline-receipt.json",
+  "website_state": "Existing default-branch source CI succeeded; latest Deploy failed before publication. Archive CI does not repair or certify that website deployment."
 }
