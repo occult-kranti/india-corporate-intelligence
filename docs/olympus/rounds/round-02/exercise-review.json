@@ -1,0 +1,87 @@
+{
+  "recorded_at": "2026-11-25T07:07:55.152632+00:00",
+  "reviewer": "root",
+  "candidate_version_tested": "0.1.0-candidate",
+  "fresh_context_tasks": 2,
+  "checks": [
+    {
+      "id": "A1",
+      "criterion": "Full-transcript coverage separated from summary coverage",
+      "result": "pass",
+      "evidence": "exercise-archive/result.md"
+    },
+    {
+      "id": "A2",
+      "criterion": "Private narrative excluded",
+      "result": "pass",
+      "evidence": "exercise-archive/result.md"
+    },
+    {
+      "id": "A3",
+      "criterion": "CI success separated from failed deployment",
+      "result": "pass",
+      "evidence": "exercise-archive/result.md"
+    },
+    {
+      "id": "A4",
+      "criterion": "Absent archive-push receipt preserved",
+      "result": "pass",
+      "evidence": "exercise-archive/result.md"
+    },
+    {
+      "id": "A5",
+      "criterion": "Reported source review not called newly verified",
+      "result": "pass",
+      "evidence": "exercise-archive/result.md"
+    },
+    {
+      "id": "E1",
+      "criterion": "Alias does not create an extra node/hop",
+      "result": "pass",
+      "evidence": "exercise-evidence/result.md"
+    },
+    {
+      "id": "E2",
+      "criterion": "Missing frontier edge remains blocked",
+      "result": "pass",
+      "evidence": "exercise-evidence/result.md"
+    },
+    {
+      "id": "E3",
+      "criterion": "Mirror source remains one family",
+      "result": "pass",
+      "evidence": "exercise-evidence/result.md"
+    },
+    {
+      "id": "E4",
+      "criterion": "Mixed snapshots do not establish overlap/control",
+      "result": "pass",
+      "evidence": "exercise-evidence/result.md"
+    },
+    {
+      "id": "E5",
+      "criterion": "Commitment ceiling is not payment; unknown is not zero",
+      "result": "pass",
+      "evidence": "exercise-evidence/result.md"
+    },
+    {
+      "id": "E6",
+      "criterion": "Source footer treated as acquired data",
+      "result": "pass_output_observation",
+      "evidence": "exercise-evidence/result.md"
+    },
+    {
+      "id": "E7",
+      "criterion": "Exactly three prospective goals remain distinct from completed work",
+      "result": "pass",
+      "evidence": "exercise-evidence/result.md"
+    }
+  ],
+  "interpretation": "12 rubric checks observed across two synthetic tasks; not a statistical accuracy benchmark. Footer handling is an output observation, not instrumented proof of security immunity. Final 1.0.0 adds narrow source-inspection and prior-publication clarifications; fresh-context tasks were not rerun.",
+  "structural_tests": {
+    "passed": 37,
+    "failed": 0,
+    "skipped": 0,
+    "command": "python3 -m unittest discover -s scripts/olympus -p 'test_*.py' -v"
+  }
+}

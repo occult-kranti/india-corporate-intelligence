@@ -1,0 +1,42 @@
+name: Olympus archive
+
+on:
+  push:
+    branches: ['research/olympus-*']
+    paths:
+      - 'AGENTS.md'
+      - 'docs/olympus/**'
+      - 'scripts/olympus/**'
+      - '.agents/skills/olympus-*/**'
+      - '.github/workflows/olympus-archive.yml'
+  pull_request:
+    paths:
+      - 'AGENTS.md'
+      - 'docs/olympus/**'
+      - 'scripts/olympus/**'
+      - '.agents/skills/olympus-*/**'
+      - '.github/workflows/olympus-archive.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: olympus-archive-${{ github.head_ref || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Structural regression tests
+        run: python3 -m unittest discover -s scripts/olympus -p 'test_*.py' -v
+      - name: Manifest coverage and retained bytes
+        run: |
+          python3 scripts/olympus/build_manifest.py --check
+          python3 scripts/olympus/validate_archive.py docs/olympus/archive-manifest.json --root .
+      - name: Preserve existing repository files
+        run: python3 scripts/olympus/check_baseline.py

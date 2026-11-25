@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_version": "0.1.0-candidate",
+  "prepared_at": "2026-11-25T06:46:37Z",
+  "prepared_at_user_zone": "2026-11-25T01:46:37-05:00",
+  "owner": "/root/methods_sources",
+  "scope": "Eight primary methodological sources; no new substantive case claims",
+  "access_method": "search_service open/find/click extracted-web text",
+  "original_bytes_retained": false,
+  "original_bytes_sha256": null,
+  "hash_limit": "Attachment hashes below are actual local byte hashes. Web locators identify inspected extracted text, not retained original HTML bytes.",
+  "baseline": [
+    {
+      "attachment": "01-00_INDEX.md",
+      "document": "00_INDEX.md",
+      "document_date": "2026-10-15",
+      "sha256": "099ef3b4a78772a91f9cf96830e9351d1add32f405d7f82d59a87f64c41bf7ca",
+      "bytes": 4539
+    },
+    {
+      "attachment": "04-03_PATH_REVIEW_SKILL.md",
+      "document": "03_PATH_REVIEW_SKILL.md",
+      "document_date": null,
+      "sha256": "72eb766db6e0aa340c86e239ffc941fd41ecde7d3eae5be09ee7deabeec951f7",
+      "bytes": 3627
+    },
+    {
+      "attachment": "06-05_RESEARCH_OPERATING_PROTOCOL.md",
+      "document": "05_RESEARCH_OPERATING_PROTOCOL.md",
+      "document_date": "2026-10-16",
+      "sha256": "d9f3ef029c8ca39b497619b5fdd92493554c4f9fc1b7cf4e6b4c460564f43068",
+      "bytes": 10841
+    },
+    {
+      "attachment": "13-12_CASE_TEAM_OPERATING_REFERENCE.md.txt",
+      "document": "12_CASE_TEAM_OPERATING_REFERENCE.md.txt",
+      "document_date": "2026-10-16",
+      "sha256": "6ff07099c03275541ae22e2b53cbb6020dd1895c3ddb236c4973126e1e88f4da",
+      "bytes": 4324
+    }
+  ],
+  "sources": [
+    {
+      "id": "M01",
+      "title": "How we built our multi-agent research system",
+      "publisher": "Anthropic",
+      "source_family": "anthropic",
+      "requested_url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "resolved_url": "https://www.anthropic.com/research/multi-agent-research-system",
+      "published_at": "2025-06-13",
+      "retrieved_at": null,
+      "retrieval_precision": "bounded by two observed UTC clock receipts; exact per-request timestamp not retained",
+      "access_status": "opened",
+      "locators": [
+        "Architecture overview for Research",
+        "Prompt engineering and evaluations for research agents, item 2",
+        "Effective evaluation of agents"
+      ],
+      "web_refs": [
+        "turn576912210view0",
+        "turn977262551view0",
+        "turn256356909view3"
+      ],
+      "supported": "Bounded delegation and task outputs, dependency-aware parallel work, and outcome-oriented evaluations.",
+      "limits": "Vendor engineering account and internal evaluations, not a benchmark of Olympus or a universal worker-count rule.",
+      "retrieved_between": {
+        "start": "2026-11-25T06:44:55Z",
+        "end": "2026-11-25T06:46:37Z"
+      }
+    },
+    {
+      "id": "M02",
+      "title": "Effective context engineering for AI agents",
+      "publisher": "Anthropic",
+      "source_family": "anthropic",
+      "requested_url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "resolved_url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+      "published_at": "2025-09-29",
+      "retrieved_at": null,
+      "retrieval_precision": "bounded by two observed UTC clock receipts; exact per-request timestamp not retained",
+      "access_status": "opened",
+      "locators": [
+        "Compaction",
+        "Structured note-taking",
+        "Sub-agent architectures"
+      ],
+      "web_refs": [
+        "turn576912210view1",
+        "turn256356909view4",
+        "turn256356909view5"
+      ],
+      "supported": "Compact durable state and selective retrieval can support extended tasks; compaction can lose critical context.",
+      "limits": "Does not establish automatic cross-chat access, complete recall or a configured memory service in this environment.",
+      "retrieved_between": {
+        "start": "2026-11-25T06:44:55Z",
+        "end": "2026-11-25T06:46:37Z"
+      }
+    },
+    {
+      "id": "M03",
+      "title": "LLM Prompt Injection Prevention Cheat Sheet",
+      "publisher": "OWASP Cheat Sheet Series",
+      "source_family": "owasp",
+      "requested_url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+      "resolved_url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+      "published_at": null,
+      "retrieved_at": null,
+      "retrieval_precision": "bounded by two observed UTC clock receipts; exact per-request timestamp not retained",
+      "access_status": "opened",
+      "locators": [
+        "Structured Prompts with Clear Separation",
+        "Secure Implementation Pipeline",
+        "Smoke-Testing Your Defenses",
+        "Grade the intended outcome"
+      ],
+      "web_refs": [
+        "turn576912210view2",
+        "turn977262551view3",
+        "turn977262551view4"
+      ],
+      "supported": "Tool-boundary enforcement, harmless instrumented tests, benign controls and separate inconclusive results.",
+      "limits": "Illustrative guidance, not a complete defense or evidence that any Olympus fixture has passed.",
+      "retrieved_between": {
+        "start": "2026-11-25T06:44:55Z",
+        "end": "2026-11-25T06:46:37Z"
+      }
+    },
+    {
+      "id": "M04",
+      "title": "Technical Documentation",
+      "publisher": "OCCRP Aleph",
+      "source_family": "occrp-aleph",
+      "requested_url": "https://docs.aleph.occrp.org/developers/",
+      "resolved_url": "https://docs.aleph.occrp.org/developers/",
+      "published_at": null,
+      "page_last_updated": "2023-07-24",
+      "retrieved_at": null,
+      "retrieval_precision": "bounded by two observed UTC clock receipts; exact per-request timestamp not retained",
+      "access_status": "opened",
+      "locators": [
+        "Technical Documentation, introductory paragraphs",
+        "Getting data in and out"
+      ],
+      "web_refs": [
+        "turn576912210view3"
+      ],
+      "supported": "Structured and unstructured investigative information can share a typed data model.",
+      "limits": "Conceptual reuse only; no Aleph installation, source access or truth certification was performed.",
+      "retrieved_between": {
+        "start": "2026-11-25T06:44:55Z",
+        "end": "2026-11-25T06:46:37Z"
+      }
+    },
+    {
+      "id": "M05",
+      "title": "FollowTheMoney",
+      "publisher": "OCCRP Aleph",
+      "source_family": "occrp-aleph",
+      "requested_url": "https://docs.aleph.occrp.org/developers/followthemoney",
+      "resolved_url": "https://docs.aleph.occrp.org/developers/followthemoney/",
+      "published_at": null,
+      "page_last_updated": "2023-07-24",
+      "retrieved_at": null,
+      "retrieval_precision": "bounded by two observed UTC clock receipts; exact per-request timestamp not retained",
+      "access_status": "opened",
+      "locators": [
+        "Schema",
+        "Things",
+        "Intervals"
+      ],
+      "web_refs": [
+        "turn256356909view1",
+        "turn977262551view1"
+      ],
+      "supported": "Differentiate entities from relational or event-like intervals, including their time scope.",
+      "limits": "High-level overview; proposed Olympus fields are not an implemented or validated FtM mapping.",
+      "retrieved_between": {
+        "start": "2026-11-25T06:44:55Z",
+        "end": "2026-11-25T06:46:37Z"
+      }
+    },
+    {
+      "id": "M06",
+      "title": "Offshore Leaks Database FAQs",
+      "publisher": "International Consortium of Investigative Journalists",
+      "source_family": "icij",
+      "requested_url": "https://www.icij.org/inside-icij/2013/06/offshore-leaks-database-faqs/",
+      "resolved_url": "https://www.icij.org/inside-icij/2013/06/offshore-leaks-database-faqs/",
+      "published_at": "2013-06-13",
+      "retrieved_at": null,
+      "retrieval_precision": "bounded by two observed UTC clock receipts; exact per-request timestamp not retained",
+      "access_status": "opened",
+      "locators": [
+        "Should I assume that the people and companies mentioned in the database are involved in tax avoidance or evasion?",
+        "I don't see documents in the database. Where can I find them?",
+        "Why did you publish people's addresses?",
+        "Why didn't ICIJ publish all of the data?"
+      ],
+      "web_refs": [
+        "turn576912210view4"
+      ],
+      "supported": "Published data are a subset; inclusion does not imply misconduct; same-name matching needs identity evidence.",
+      "limits": "Historical FAQ, not a current global coverage audit or permission to republish private information.",
+      "retrieved_between": {
+        "start": "2026-11-25T06:44:55Z",
+        "end": "2026-11-25T06:46:37Z"
+      }
+    },
+    {
+      "id": "M07",
+      "title": "Prompt caching",
+      "publisher": "Claude Platform Docs",
+      "source_family": "anthropic",
+      "requested_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "resolved_url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "published_at": null,
+      "retrieved_at": null,
+      "retrieval_precision": "bounded by two observed UTC clock receipts; exact per-request timestamp not retained",
+      "access_status": "opened",
+      "locators": [
+        "Prompt caching, introduction",
+        "Tracking cache performance"
+      ],
+      "web_refs": [
+        "turn576912210view5",
+        "turn256356909view7"
+      ],
+      "supported": "Use actual cache creation/read token fields when measuring provider API caching.",
+      "limits": "Documentation was read; no provider API, account settings, prices, cache hits or savings were measured.",
+      "retrieved_between": {
+        "start": "2026-11-25T06:44:55Z",
+        "end": "2026-11-25T06:46:37Z"
+      }
+    },
+    {
+      "id": "M08",
+      "title": "PROV-Overview: An Overview of the PROV Family of Documents",
+      "publisher": "W3C Provenance Working Group",
+      "source_family": "w3c-prov",
+      "requested_url": "https://www.w3.org/TR/prov-overview/",
+      "resolved_url": "https://www.w3.org/TR/prov-overview/",
+      "published_at": "2013-04-30",
+      "publication_status": "Working Group Note; non-normative overview",
+      "retrieved_at": null,
+      "retrieval_precision": "bounded by two observed UTC clock receipts; exact per-request timestamp not retained",
+      "access_status": "opened",
+      "locators": [
+        "Abstract",
+        "Status of This Document",
+        "1. Introduction"
+      ],
+      "web_refs": [
+        "turn256356909view0",
+        "turn977262551view2"
+      ],
+      "supported": "Provenance can identify produced objects, activities, responsible parties, derivations and versions.",
+      "limits": "An overview Note, not a certification of Olympus; no RDF or full PROV conformance is claimed.",
+      "retrieved_between": {
+        "start": "2026-11-25T06:44:55Z",
+        "end": "2026-11-25T06:46:37Z"
+      }
+    }
+  ]
+}

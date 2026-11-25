@@ -1,0 +1,1908 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-11-25T06:57:26.636144+00:00",
+  "sources": [
+    {
+      "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+      "source_family": "www.anthropic.com",
+      "references": [
+        {
+          "file": "05_RESEARCH_OPERATING_PROTOCOL.md",
+          "line_start": 55,
+          "line_end": 55,
+          "section": "Methods sources checked October 16, 2026",
+          "document_date": "2026-10-16",
+          "context": "- Anthropic, multi-agent research system: https://www.anthropic.com/engineering/multi-agent-research-system . Supports separating independent research work and explicit task contracts; also documents cost and coordination tradeoffs. Its internal benchmark improvement is not an Olympus result."
+        },
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 276,
+          "line_end": 276,
+          "section": "OM06: How we built our multi-agent research system",
+          "document_date": "2026-10-16",
+          "context": "Source: https://www.anthropic.com/engineering/multi-agent-research-system",
+          "reading_record_id": "OM06",
+          "reading_depth_as_reported": "selected_sections. Location: Benefits, architecture, task prompting and evaluation.",
+          "limitations_as_reported": "Vendor internal evaluation; gains and token ratios are not Olympus measurements or universal effects."
+        }
+      ],
+      "source_id": "OLY-S001",
+      "source_type": "official_method_documentation",
+      "historical_access_status": "checkpoint_reports_method_source_checked_2026-10-16",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+      "source_family": "www.anthropic.com",
+      "references": [
+        {
+          "file": "05_RESEARCH_OPERATING_PROTOCOL.md",
+          "line_start": 56,
+          "line_end": 56,
+          "section": "Methods sources checked October 16, 2026",
+          "document_date": "2026-10-16",
+          "context": "- Anthropic, effective context engineering: https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents . Supports focused context, selective retrieval and preserving essential decisions across long work. Project records remain source-linked and reviewable."
+        },
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 66,
+          "line_end": 66,
+          "section": "5. Use compact, reversible context",
+          "document_date": "2026-10-16",
+          "context": "[Anthropic's context guidance](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) and [Simon Willison's subagent chapter](https://simonwillison.net/guides/agentic-engineering-patterns/subagents/) support focused contexts and selective retrieval. We adapt those ideas to evidence records whose qualifications must survive compression."
+        },
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 286,
+          "line_end": 286,
+          "section": "OM07: Effective context engineering for AI agents",
+          "document_date": "2026-10-16",
+          "context": "Source: https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+          "reading_record_id": "OM07",
+          "reading_depth_as_reported": "selected_sections. Location: Context retrieval; compaction; structured notes; subagent architectures.",
+          "limitations_as_reported": "Compression can omit crucial context; artifact reference is not factual corroboration."
+        }
+      ],
+      "source_id": "OLY-S002",
+      "source_type": "official_method_documentation",
+      "historical_access_status": "checkpoint_reports_method_source_checked_2026-10-16",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "source_family": "platform.claude.com",
+      "references": [
+        {
+          "file": "05_RESEARCH_OPERATING_PROTOCOL.md",
+          "line_start": 57,
+          "line_end": 57,
+          "section": "Methods sources checked October 16, 2026",
+          "document_date": "2026-10-16",
+          "context": "- Claude API prompt caching: https://platform.claude.com/docs/en/build-with-claude/prompt-caching . Provider-specific prefix caching is separate from evidence storage. No API cache, billing account or key is configured by reading these docs."
+        }
+      ],
+      "source_id": "OLY-S003",
+      "source_type": "official_method_documentation",
+      "historical_access_status": "checkpoint_reports_method_source_checked_2026-10-16",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html",
+      "source_family": "cheatsheetseries.owasp.org",
+      "references": [
+        {
+          "file": "05_RESEARCH_OPERATING_PROTOCOL.md",
+          "line_start": 58,
+          "line_end": 58,
+          "section": "Methods sources checked October 16, 2026",
+          "document_date": "2026-10-16",
+          "context": "- OWASP, prompt injection prevention: https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html . Supports separation of instructions/data, restricted tool authority and observable defensive tests; neither filtering nor a model judge is a complete guarantee."
+        }
+      ],
+      "source_id": "OLY-S004",
+      "source_type": "official_method_documentation",
+      "historical_access_status": "checkpoint_reports_method_source_checked_2026-10-16",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://docs.aleph.occrp.org/developers/",
+      "source_family": "docs.aleph.occrp.org",
+      "references": [
+        {
+          "file": "05_RESEARCH_OPERATING_PROTOCOL.md",
+          "line_start": 59,
+          "line_end": 59,
+          "section": "Methods sources checked October 16, 2026",
+          "document_date": "2026-10-16",
+          "context": "- OCCRP Aleph technical introduction: https://docs.aleph.occrp.org/developers/ . FollowTheMoney offers useful typed entity/relationship concepts. Adoption requires reviewed mapping and licensing, not a blind replacement of the current registry."
+        }
+      ],
+      "source_id": "OLY-S005",
+      "source_type": "official_method_documentation",
+      "historical_access_status": "checkpoint_reports_method_source_checked_2026-10-16",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://www.icij.org/inside-icij/2013/06/offshore-leaks-database-faqs/",
+      "source_family": "www.icij.org",
+      "references": [
+        {
+          "file": "05_RESEARCH_OPERATING_PROTOCOL.md",
+          "line_start": 60,
+          "line_end": 60,
+          "section": "Methods sources checked October 16, 2026",
+          "document_date": "2026-10-16",
+          "context": "- ICIJ Offshore Leaks methodology/FAQ: https://www.icij.org/inside-icij/2013/06/offshore-leaks-database-faqs/ . Public extracts are not the entire underlying archive; same-name matches and the presence of an offshore entity require contextual checking."
+        }
+      ],
+      "source_id": "OLY-S006",
+      "source_type": "official_method_documentation",
+      "historical_access_status": "checkpoint_reports_method_source_checked_2026-10-16",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/projects",
+      "source_family": "learn.chatgpt.com",
+      "references": [
+        {
+          "file": "05_RESEARCH_OPERATING_PROTOCOL.md",
+          "line_start": 66,
+          "line_end": 66,
+          "section": "ChatGPT Project setup",
+          "document_date": "2026-10-16",
+          "context": "Keep one outcome per chat and shared project instructions/source files for durable context. A Project does not automatically mount a repository or local folder, and creating more chats does not guarantee they share every transcript or run unattended. Verify each chat's actual tools and attached sources. Pinning changes visibility, not evidence access. Official documentation: https://learn.chatgpt.com/docs/projects ."
+        },
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 30,
+          "line_end": 30,
+          "section": "2. Make capability a first-class field",
+          "document_date": "2026-10-16",
+          "context": "Official documentation distinguishes Project context, actual tasks and API orchestration. Projects group chats and sources; the Agents API provides configured subagent tools and shared environment behavior; dots can coordinate background agents. These are separate surfaces. The account and current runtime must prove which one is available. [Projects](https://learn.chatgpt.com/docs/projects), [tasks](https://learn.chatgpt.com/docs/dots/tasks-and-memory), [API multi-agent](https://developers.openai.com/api/docs/guides/agents-api/multi-agent)."
+        },
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 236,
+          "line_end": 236,
+          "section": "OM02: Projects and chats",
+          "document_date": "2026-10-16",
+          "context": "Source: https://learn.chatgpt.com/docs/projects",
+          "reading_record_id": "OM02",
+          "reading_depth_as_reported": "selected_sections. Location: Choose a project; Work in a project; Start a chat without a project.",
+          "limitations_as_reported": "A project does not itself confer direct local-filesystem access or prove a running worker."
+        }
+      ],
+      "source_id": "OLY-S007",
+      "source_type": "official_method_documentation",
+      "historical_access_status": "checkpoint_reports_method_source_checked_2026-10-16",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+      "source_family": "developers.openai.com",
+      "references": [
+        {
+          "file": "05_RESEARCH_OPERATING_PROTOCOL.md",
+          "line_start": 68,
+          "line_end": 68,
+          "section": "ChatGPT Project setup",
+          "document_date": "2026-10-16",
+          "context": "For prompting, start with explicit task context, output schema and representative examples, then evaluate observable outputs. No universal best prompt or model is claimed. Official guidance: https://developers.openai.com/api/docs/guides/prompt-engineering and https://developers.openai.com/api/docs/guides/evaluation-best-practices . Defensive red-team work is restricted to authorized, harmless tests; see https://developers.openai.com/api/docs/guides/red-teaming ."
+        }
+      ],
+      "source_id": "OLY-S008",
+      "source_type": "official_method_documentation",
+      "historical_access_status": "checkpoint_reports_method_source_checked_2026-10-16",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/guides/evaluation-best-practices",
+      "source_family": "developers.openai.com",
+      "references": [
+        {
+          "file": "05_RESEARCH_OPERATING_PROTOCOL.md",
+          "line_start": 68,
+          "line_end": 68,
+          "section": "ChatGPT Project setup",
+          "document_date": "2026-10-16",
+          "context": "For prompting, start with explicit task context, output schema and representative examples, then evaluate observable outputs. No universal best prompt or model is claimed. Official guidance: https://developers.openai.com/api/docs/guides/prompt-engineering and https://developers.openai.com/api/docs/guides/evaluation-best-practices . Defensive red-team work is restricted to authorized, harmless tests; see https://developers.openai.com/api/docs/guides/red-teaming ."
+        }
+      ],
+      "source_id": "OLY-S009",
+      "source_type": "official_method_documentation",
+      "historical_access_status": "checkpoint_reports_method_source_checked_2026-10-16",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/guides/red-teaming",
+      "source_family": "developers.openai.com",
+      "references": [
+        {
+          "file": "05_RESEARCH_OPERATING_PROTOCOL.md",
+          "line_start": 68,
+          "line_end": 68,
+          "section": "ChatGPT Project setup",
+          "document_date": "2026-10-16",
+          "context": "For prompting, start with explicit task context, output schema and representative examples, then evaluate observable outputs. No universal best prompt or model is claimed. Official guidance: https://developers.openai.com/api/docs/guides/prompt-engineering and https://developers.openai.com/api/docs/guides/evaluation-best-practices . Defensive red-team work is restricted to authorized, harmless tests; see https://developers.openai.com/api/docs/guides/red-teaming ."
+        }
+      ],
+      "source_id": "OLY-S010",
+      "source_type": "official_method_documentation",
+      "historical_access_status": "checkpoint_reports_method_source_checked_2026-10-16",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://documents1.worldbank.org/curated/en/167701504859416719/pdf/Disclosable-Version-of-the-ISR-South-Sudan-Emergency-Food-and-Nutrition-Security-Project-P163559-Sequence-No-01.pdf",
+      "source_family": "documents1.worldbank.org",
+      "references": [
+        {
+          "file": "06_SECTOR_RESEARCH_CHECKPOINT.md",
+          "line_start": 34,
+          "line_end": 34,
+          "section": "Primary anchors",
+          "document_date": "2026-10-16T04:22:00Z",
+          "context": "- South Sudan implementation report: https://documents1.worldbank.org/curated/en/167701504859416719/pdf/Disclosable-Version-of-the-ISR-South-Sudan-Emergency-Food-and-Nutrition-Security-Project-P163559-Sequence-No-01.pdf"
+        }
+      ],
+      "source_id": "OLY-S011",
+      "source_type": "original_institution_or_issuer_document_anchor",
+      "historical_access_status": "checkpoint_cites_original_or_publisher_material_and_reports_scoped_review",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://documents1.worldbank.org/curated/en/450361593703199530/pdf/South-Sudan-Emergency-Food-and-Nutrition-Security-Project.pdf",
+      "source_family": "documents1.worldbank.org",
+      "references": [
+        {
+          "file": "06_SECTOR_RESEARCH_CHECKPOINT.md",
+          "line_start": 35,
+          "line_end": 35,
+          "section": "Primary anchors",
+          "document_date": "2026-10-16T04:22:00Z",
+          "context": "- South Sudan completion report: https://documents1.worldbank.org/curated/en/450361593703199530/pdf/South-Sudan-Emergency-Food-and-Nutrition-Security-Project.pdf"
+        }
+      ],
+      "source_id": "OLY-S012",
+      "source_type": "original_institution_or_issuer_document_anchor",
+      "historical_access_status": "checkpoint_cites_original_or_publisher_material_and_reports_scoped_review",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1966983/000095017025046424/lac-ex10_14.htm",
+      "source_family": "www.sec.gov",
+      "references": [
+        {
+          "file": "06_SECTOR_RESEARCH_CHECKPOINT.md",
+          "line_start": 36,
+          "line_end": 36,
+          "section": "Primary anchors",
+          "document_date": "2026-10-16T04:22:00Z",
+          "context": "- Thacker Pass note agreement: https://www.sec.gov/Archives/edgar/data/1966983/000095017025046424/lac-ex10_14.htm"
+        }
+      ],
+      "source_id": "OLY-S013",
+      "source_type": "original_institution_or_issuer_document_anchor",
+      "historical_access_status": "checkpoint_cites_original_or_publisher_material_and_reports_scoped_review",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1966983/000119312526115081/lac-20251231.htm",
+      "source_family": "www.sec.gov",
+      "references": [
+        {
+          "file": "06_SECTOR_RESEARCH_CHECKPOINT.md",
+          "line_start": 37,
+          "line_end": 37,
+          "section": "Primary anchors",
+          "document_date": "2026-10-16T04:22:00Z",
+          "context": "- Lithium Americas FY2025 annual report: https://www.sec.gov/Archives/edgar/data/1966983/000119312526115081/lac-20251231.htm"
+        }
+      ],
+      "source_id": "OLY-S014",
+      "source_type": "original_institution_or_issuer_document_anchor",
+      "historical_access_status": "checkpoint_cites_original_or_publisher_material_and_reports_scoped_review",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://www.rss.org/pdf/Sarkarywah_Prativedan_2026_Eng.pdf",
+      "source_family": "www.rss.org",
+      "references": [
+        {
+          "file": "06_SECTOR_RESEARCH_CHECKPOINT.md",
+          "line_start": 38,
+          "line_end": 38,
+          "section": "Primary anchors",
+          "document_date": "2026-10-16T04:22:00Z",
+          "context": "- RSS original report: https://www.rss.org/pdf/Sarkarywah_Prativedan_2026_Eng.pdf"
+        }
+      ],
+      "source_id": "OLY-S015",
+      "source_type": "original_institution_or_issuer_document_anchor",
+      "historical_access_status": "checkpoint_cites_original_or_publisher_material_and_reports_scoped_review",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://www.forbes.com.au/news/billionaires/the-forbes-billionaires-list-top-200/",
+      "source_family": "www.forbes.com.au",
+      "references": [
+        {
+          "file": "07_BILLIONAIRE_OVERNIGHT_CHECKPOINT.md",
+          "line_start": 26,
+          "line_end": 26,
+          "section": "Wealth snapshot",
+          "document_date": "2026-10-16T05:00:00Z",
+          "context": "[Publisher source](https://www.forbes.com.au/news/billionaires/the-forbes-billionaires-list-top-200/). These are historical estimates, not current October 2026 wealth, cash balances or audited personal accounts. Family totals cannot be assigned solely to the named person. Do not add company assets, holdings values or foundation balances to these estimates."
+        }
+      ],
+      "source_id": "OLY-S016",
+      "source_type": "publisher_wealth_estimate",
+      "historical_access_status": "checkpoint_cites_original_or_publisher_material_and_reports_scoped_review",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://nsearchives.nseindia.com/corporate/CGPOWER_06052026142912_Outcome.pdf",
+      "source_family": "nsearchives.nseindia.com",
+      "references": [
+        {
+          "file": "08_RESEARCH_RELEASE_CHECKPOINT.md",
+          "line_start": 23,
+          "line_end": 23,
+          "section": "Useful documentary progress",
+          "document_date": "2026-10-16T06:36:00Z",
+          "context": "1. CG Semi's audited issuer filing reports INR 601.46 crore received through 31 March 2026 within cumulative recognized grant receivables of INR 668.19 crore. These amounts overlap and must not be added. Government payer allocation is unnamed; no Modi personal-benefit inference follows. [Filing, physical PDF page 22, Note 8](https://nsearchives.nseindia.com/corporate/CGPOWER_06052026142912_Outcome.pdf)."
+        }
+      ],
+      "source_id": "OLY-S017",
+      "source_type": "original_institution_or_issuer_document_anchor",
+      "historical_access_status": "checkpoint_cites_original_or_publisher_material_and_reports_scoped_review",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://www.ril.com/sites/default/files/2026-05/Jio_Platforms_Limited.pdf",
+      "source_family": "www.ril.com",
+      "references": [
+        {
+          "file": "09_RESEARCH_RELEASE_CHECKPOINT.md",
+          "line_start": 25,
+          "line_end": 25,
+          "section": "Jio findings now available",
+          "document_date": "2026-10-16T08:24:00Z",
+          "context": "- At 31 March 2026, Jio's [standalone accounts, physical PDF p.27, Note 9.3](https://www.ril.com/sites/default/files/2026-05/Jio_Platforms_Limited.pdf) report Jaadhu Holdings, LLC with 892,275,913 shares / 9.98%; Google International LLC with 690,854,775 / 7.73%; and Reliance Industries Limited with 5,937,841,645 / 66.43%."
+        }
+      ],
+      "source_id": "OLY-S018",
+      "source_type": "original_institution_or_issuer_document_anchor",
+      "historical_access_status": "checkpoint_cites_original_or_publisher_material_and_reports_scoped_review",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/jun-2026/1781870482419.PDF",
+      "source_family": "www.sebi.gov.in",
+      "references": [
+        {
+          "file": "09_RESEARCH_RELEASE_CHECKPOINT.md",
+          "line_start": 26,
+          "line_end": 26,
+          "section": "Jio findings now available",
+          "document_date": "2026-10-16T08:24:00Z",
+          "context": "- The [19 June DRHP, p.98](https://www.sebi.gov.in/sebi_data/attachdocs/jun-2026/1781870482419.PDF) and [14 October RHP, p.108](https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792045029108.pdf) repeat those holdings at separate pre-issue snapshots. Their denominator is 8,939,030,830 paid-up equity shares. The SEBI October index is dated 15 October, distinct from the RHP's 14 October date. Matching selected figures do not establish uninterrupted ownership or an unchanged whole register."
+        }
+      ],
+      "source_id": "OLY-S019",
+      "source_type": "original_institution_or_issuer_document_anchor",
+      "historical_access_status": "checkpoint_cites_original_or_publisher_material_and_reports_scoped_review",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792045029108.pdf",
+      "source_family": "www.sebi.gov.in",
+      "references": [
+        {
+          "file": "09_RESEARCH_RELEASE_CHECKPOINT.md",
+          "line_start": 26,
+          "line_end": 26,
+          "section": "Jio findings now available",
+          "document_date": "2026-10-16T08:24:00Z",
+          "context": "- The [19 June DRHP, p.98](https://www.sebi.gov.in/sebi_data/attachdocs/jun-2026/1781870482419.PDF) and [14 October RHP, p.108](https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792045029108.pdf) repeat those holdings at separate pre-issue snapshots. Their denominator is 8,939,030,830 paid-up equity shares. The SEBI October index is dated 15 October, distinct from the RHP's 14 October date. Matching selected figures do not establish uninterrupted ownership or an unchanged whole register."
+        }
+      ],
+      "source_id": "OLY-S020",
+      "source_type": "original_institution_or_issuer_document_anchor",
+      "historical_access_status": "checkpoint_cites_original_or_publisher_material_and_reports_scoped_review",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://www.ril.com/sites/default/files/2023-01/Regulation30_Facebook.pdf",
+      "source_family": "www.ril.com",
+      "references": [
+        {
+          "file": "09_RESEARCH_RELEASE_CHECKPOINT.md",
+          "line_start": 27,
+          "line_end": 27,
+          "section": "Jio findings now available",
+          "document_date": "2026-10-16T08:24:00Z",
+          "context": "- RIL's [7 July 2020 disclosure](https://www.ril.com/sites/default/files/2023-01/Regulation30_Facebook.pdf) reports Jio's receipt of INR 43,574 crore from Jaadhu, with 9.99% fully diluted equity. Its [23 November 2020 disclosure](https://www.ril.com/sites/default/files/2022-12/UpdateG.pdf) reports INR 33,737 crore from Google International LLC, with 7.73% fully diluted equity. These are issuer-reported completed subscription receipts, not independent bank verification or 2026 payments."
+        }
+      ],
+      "source_id": "OLY-S021",
+      "source_type": "original_institution_or_issuer_document_anchor",
+      "historical_access_status": "checkpoint_cites_original_or_publisher_material_and_reports_scoped_review",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://www.ril.com/sites/default/files/2022-12/UpdateG.pdf",
+      "source_family": "www.ril.com",
+      "references": [
+        {
+          "file": "09_RESEARCH_RELEASE_CHECKPOINT.md",
+          "line_start": 27,
+          "line_end": 27,
+          "section": "Jio findings now available",
+          "document_date": "2026-10-16T08:24:00Z",
+          "context": "- RIL's [7 July 2020 disclosure](https://www.ril.com/sites/default/files/2023-01/Regulation30_Facebook.pdf) reports Jio's receipt of INR 43,574 crore from Jaadhu, with 9.99% fully diluted equity. Its [23 November 2020 disclosure](https://www.ril.com/sites/default/files/2022-12/UpdateG.pdf) reports INR 33,737 crore from Google International LLC, with 7.73% fully diluted equity. These are issuer-reported completed subscription receipts, not independent bank verification or 2026 payments."
+        }
+      ],
+      "source_id": "OLY-S022",
+      "source_type": "original_institution_or_issuer_document_anchor",
+      "historical_access_status": "checkpoint_cites_original_or_publisher_material_and_reports_scoped_review",
+      "audit_access_status": "URL_extracted_from_attachment_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "This record preserves a citation and its original checkpoint qualifiers; it does not freshly verify the cited assertion or permission to republish full text."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2041610/000110465926113913/tm2626659d7_ex3-1.htm",
+      "source_family": "www.sec.gov",
+      "references": [
+        {
+          "file": "recovered-texts/ellison-native-round1-capsule.txt",
+          "line_start": 66,
+          "line_end": 66,
+          "section": "Exact primary-source links and locators",
+          "document_date": "2026-10-16",
+          "context": "- charter-20261006: https://www.sec.gov/Archives/edgar/data/2041610/000110465926113913/tm2626659d7_ex3-1.htm\n  Locator: Article IV(2): voting and class economic rights. Body SHA256 bf40ad6993f121ca0b9a83f24a030a2916bce1ae11d06a6f2b10b8a352f2c074."
+        }
+      ],
+      "source_id": "OLY-S023",
+      "source_type": "primary_institution_or_issuer_anchor_historical_capsule",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights.",
+      "reported_historical_body_sha256": "bf40ad6993f121ca0b9a83f24a030a2916bce1ae11d06a6f2b10b8a352f2c074"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2041610/000110465926113913/tm2626659d7_ex10-10.htm",
+      "source_family": "www.sec.gov",
+      "references": [
+        {
+          "file": "recovered-texts/ellison-native-round1-capsule.txt",
+          "line_start": 68,
+          "line_end": 68,
+          "section": "Exact primary-source links and locators",
+          "document_date": "2026-10-16",
+          "context": "- rra-20261006: https://www.sec.gov/Archives/edgar/data/2041610/000110465926113913/tm2626659d7_ex10-10.htm\n  Locator: Article I definitions; Sections 2.02(a),(b), 2.03, and 3.05; applicable priority, holdback and blackout provisions. Body SHA256 1bf2874aee8a269198a0a201d9a38c73400c8afed80555bb2afa7bd1efd75349."
+        }
+      ],
+      "source_id": "OLY-S024",
+      "source_type": "primary_institution_or_issuer_anchor_historical_capsule",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights.",
+      "reported_historical_body_sha256": "1bf2874aee8a269198a0a201d9a38c73400c8afed80555bb2afa7bd1efd75349"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2041610/000110465926116333/tm2626659d15_8k.htm",
+      "source_family": "www.sec.gov",
+      "references": [
+        {
+          "file": "recovered-texts/ellison-native-round1-capsule.txt",
+          "line_start": 70,
+          "line_end": 70,
+          "section": "Exact primary-source links and locators",
+          "document_date": "2026-10-16",
+          "context": "- sec-0001104659-26-116333: https://www.sec.gov/Archives/edgar/data/2041610/000110465926116333/tm2626659d15_8k.htm\n  Locator: Explanatory Note: warrant issuance, exclusions and prospective 401(k) Plan substitution. Body SHA256 f5289c57b20af12b5127d63eb682d646b18728489b0ecc1f2b1b60fb9f5948b7."
+        }
+      ],
+      "source_id": "OLY-S025",
+      "source_type": "primary_institution_or_issuer_anchor_historical_capsule",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights.",
+      "reported_historical_body_sha256": "f5289c57b20af12b5127d63eb682d646b18728489b0ecc1f2b1b60fb9f5948b7"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2041610/000119312526418171/xslF345X06/ownership.xml",
+      "source_family": "www.sec.gov",
+      "references": [
+        {
+          "file": "recovered-texts/ellison-native-round1-capsule.txt",
+          "line_start": 72,
+          "line_end": 72,
+          "section": "Exact primary-source links and locators",
+          "document_date": "2026-10-16",
+          "context": "- sec-0001193125-26-418171: https://www.sec.gov/Archives/edgar/data/2041610/000119312526418171/xslF345X06/ownership.xml\n  Locator: Table I acquisition row; Table II RSU row; footnotes 1–2. Body SHA256 da1a7af6eb971465d395604af9146afafc3bc78c531ad6ae09539ff945b9e1a3."
+        }
+      ],
+      "source_id": "OLY-S026",
+      "source_type": "primary_institution_or_issuer_anchor_historical_capsule",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights.",
+      "reported_historical_body_sha256": "da1a7af6eb971465d395604af9146afafc3bc78c531ad6ae09539ff945b9e1a3"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/2041610/000119312526418162/xslF345X06/ownership.xml",
+      "source_family": "www.sec.gov",
+      "references": [
+        {
+          "file": "recovered-texts/ellison-native-round1-capsule.txt",
+          "line_start": 74,
+          "line_end": 74,
+          "section": "Exact primary-source links and locators",
+          "document_date": "2026-10-16",
+          "context": "- sec-0001193125-26-418162: https://www.sec.gov/Archives/edgar/data/2041610/000119312526418162/xslF345X06/ownership.xml\n  Locator: Form 3, no-securities remark; metadata for initial-status context. Body SHA256 23bce4e28326d2bfea9b403990b5b5b369d28c403bb57572f0cef9ae31ef8c34."
+        }
+      ],
+      "source_id": "OLY-S027",
+      "source_type": "primary_institution_or_issuer_anchor_historical_capsule",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights.",
+      "reported_historical_body_sha256": "23bce4e28326d2bfea9b403990b5b5b369d28c403bb57572f0cef9ae31ef8c34"
+    },
+    {
+      "url": "https://data.sec.gov/submissions/CIK0002041610.json",
+      "source_family": "data.sec.gov",
+      "references": [
+        {
+          "file": "recovered-texts/ellison-native-round1-capsule.txt",
+          "line_start": 76,
+          "line_end": 76,
+          "section": "Exact primary-source links and locators",
+          "document_date": "2026-10-16",
+          "context": "- issuer-submissions: https://data.sec.gov/submissions/CIK0002041610.json\n  Locator: CIK 0002041610, recent filing records for accessions 0001104659-26-116333, 0001193125-26-418171 and 0001193125-26-418162. Body SHA256 36e3e6d59018a252f58e5ec8fe9e90df1683a7c3e4cc62de022c959b5aca1ca9."
+        }
+      ],
+      "source_id": "OLY-S028",
+      "source_type": "primary_institution_or_issuer_anchor_historical_capsule",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights.",
+      "reported_historical_body_sha256": "36e3e6d59018a252f58e5ec8fe9e90df1683a7c3e4cc62de022c959b5aca1ca9"
+    },
+    {
+      "url": "https://www.adanienterprises.com/-/media/Project/Enterprises/Investors/Corporate-Announcement/Acquisition_BTA_Punj-Llyod.pdf",
+      "source_family": "www.adanienterprises.com",
+      "references": [
+        {
+          "file": "recovered-texts/adani-native-partial-round1-capsule.txt",
+          "line_start": 128,
+          "line_end": 128,
+          "section": "",
+          "document_date": "2026-10-16",
+          "context": "      \"url\": \"https://www.adanienterprises.com/-/media/Project/Enterprises/Investors/Corporate-Announcement/Acquisition_BTA_Punj-Llyod.pdf\","
+        }
+      ],
+      "source_id": "OLY-S029",
+      "source_type": "primary_institution_or_issuer_anchor_historical_capsule",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://www.adanienterprises.com/-/media/Project/Enterprises/Investors/Corporate-Announcement/AelIntimation01032026BTA.pdf",
+      "source_family": "www.adanienterprises.com",
+      "references": [
+        {
+          "file": "recovered-texts/adani-native-partial-round1-capsule.txt",
+          "line_start": 132,
+          "line_end": 132,
+          "section": "",
+          "document_date": "2026-10-16",
+          "context": "      \"url\": \"https://www.adanienterprises.com/-/media/Project/Enterprises/Investors/Corporate-Announcement/AelIntimation01032026BTA.pdf\","
+        }
+      ],
+      "source_id": "OLY-S030",
+      "source_type": "primary_institution_or_issuer_anchor_historical_capsule",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://www.adanienterprises.com/-/media/Project/Enterprises/Investors/Investor-Downloads/Financials-of-Subsidiary-Companies/Financials-for-FY-26-III.zip",
+      "source_family": "www.adanienterprises.com",
+      "references": [
+        {
+          "file": "recovered-texts/adani-native-partial-round1-capsule.txt",
+          "line_start": 136,
+          "line_end": 136,
+          "section": "",
+          "document_date": "2026-10-16",
+          "context": "      \"url\": \"https://www.adanienterprises.com/-/media/Project/Enterprises/Investors/Investor-Downloads/Financials-of-Subsidiary-Companies/Financials-for-FY-26-III.zip\","
+        }
+      ],
+      "source_id": "OLY-S031",
+      "source_type": "primary_institution_or_issuer_anchor_historical_capsule",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=48f6bc5087f8de50d66165350cbb353e",
+      "source_family": "www.inspace.gov.in",
+      "references": [
+        {
+          "file": "recovered-texts/adani-native-partial-round1-capsule.txt",
+          "line_start": 141,
+          "line_end": 141,
+          "section": "",
+          "document_date": "2026-10-16",
+          "context": "      \"url\": \"https://www.inspace.gov.in/sys_attachment.do?sys_id=48f6bc5087f8de50d66165350cbb353e\","
+        }
+      ],
+      "source_id": "OLY-S032",
+      "source_type": "primary_institution_or_issuer_anchor_historical_capsule",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/dots/tasks-and-memory",
+      "source_family": "learn.chatgpt.com",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 30,
+          "line_end": 30,
+          "section": "2. Make capability a first-class field",
+          "document_date": "2026-10-16",
+          "context": "Official documentation distinguishes Project context, actual tasks and API orchestration. Projects group chats and sources; the Agents API provides configured subagent tools and shared environment behavior; dots can coordinate background agents. These are separate surfaces. The account and current runtime must prove which one is available. [Projects](https://learn.chatgpt.com/docs/projects), [tasks](https://learn.chatgpt.com/docs/dots/tasks-and-memory), [API multi-agent](https://developers.openai.com/api/docs/guides/agents-api/multi-agent)."
+        },
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 246,
+          "line_end": 246,
+          "section": "OM03: Tasks and memory",
+          "document_date": "2026-10-16",
+          "context": "Source: https://learn.chatgpt.com/docs/dots/tasks-and-memory",
+          "reading_record_id": "OM03",
+          "reading_depth_as_reported": "selected_sections. Location: Assigned work, task environments and continuation.",
+          "limitations_as_reported": "Account/runtime availability and lifecycle must be observed; no infinite-autonomy claim."
+        }
+      ],
+      "source_id": "OLY-S033",
+      "source_type": "historical_method_or_evidence_reference",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/multi-agent",
+      "source_family": "developers.openai.com",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 30,
+          "line_end": 30,
+          "section": "2. Make capability a first-class field",
+          "document_date": "2026-10-16",
+          "context": "Official documentation distinguishes Project context, actual tasks and API orchestration. Projects group chats and sources; the Agents API provides configured subagent tools and shared environment behavior; dots can coordinate background agents. These are separate surfaces. The account and current runtime must prove which one is available. [Projects](https://learn.chatgpt.com/docs/projects), [tasks](https://learn.chatgpt.com/docs/dots/tasks-and-memory), [API multi-agent](https://developers.openai.com/api/docs/guides/agents-api/multi-agent)."
+        },
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 226,
+          "line_end": 226,
+          "section": "OM01: Multi-agent",
+          "document_date": "2026-10-16",
+          "context": "Source: https://developers.openai.com/api/docs/guides/agents-api/multi-agent",
+          "reading_record_id": "OM01",
+          "reading_depth_as_reported": "selected_sections. Location: When to use subagents; enable orchestration; environment and tools; observe delegation.",
+          "limitations_as_reported": "API configuration does not establish capabilities in an ordinary Project chat."
+        }
+      ],
+      "source_id": "OLY-S034",
+      "source_type": "historical_method_or_evidence_reference",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://arxiv.org/html/2512.08296v3",
+      "source_family": "arxiv.org",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 50,
+          "line_end": 50,
+          "section": "4. Protect research capacity",
+          "document_date": "2026-10-16",
+          "context": "This allocation is a proposed local policy, not a universal optimum. [Kim et al., v3](https://arxiv.org/html/2512.08296v3) find architecture benefits depend on task structure; sequential and tool-heavy work can suffer coordination overhead. We therefore parallelize independent source families and keep dependent joins controlled. No published benchmark gain is claimed for Olympus."
+        },
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 306,
+          "line_end": 306,
+          "section": "OM09: Towards a Science of Scaling Agent Systems",
+          "document_date": "2026-10-16",
+          "context": "Source: https://arxiv.org/html/2512.08296v3",
+          "reading_record_id": "OM09",
+          "reading_depth_as_reported": "selected_sections. Location: Abstract and selected setup/results passages.",
+          "limitations_as_reported": "The revised abstract describes 260 configurations/six benchmarks, unlike older 180/four summaries. No universal superiority or Olympus speedup inferred."
+        }
+      ],
+      "source_id": "OLY-S035",
+      "source_type": "research_paper_reading_depth_varies",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://simonwillison.net/guides/agentic-engineering-patterns/subagents/",
+      "source_family": "simonwillison.net",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 66,
+          "line_end": 66,
+          "section": "5. Use compact, reversible context",
+          "document_date": "2026-10-16",
+          "context": "[Anthropic's context guidance](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) and [Simon Willison's subagent chapter](https://simonwillison.net/guides/agentic-engineering-patterns/subagents/) support focused contexts and selective retrieval. We adapt those ideas to evidence records whose qualifications must survive compression."
+        },
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 316,
+          "line_end": 316,
+          "section": "OM10: Subagents, Agentic Engineering Patterns",
+          "document_date": "2026-10-16",
+          "context": "Source: https://simonwillison.net/guides/agentic-engineering-patterns/subagents/",
+          "reading_record_id": "OM10",
+          "reading_depth_as_reported": "selected_sections. Location: Explore subagent; parallel and specialist subagents.",
+          "limitations_as_reported": "Practitioner chapter, not controlled performance evidence; runtime support differs."
+        }
+      ],
+      "source_id": "OLY-S036",
+      "source_type": "practitioner_guidance_not_controlled_performance_evidence",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://developers.openai.com/api/docs/guides/prompt-caching",
+      "source_family": "developers.openai.com",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 68,
+          "line_end": 68,
+          "section": "5. Use compact, reversible context",
+          "document_date": "2026-10-16",
+          "context": "Provider prompt caching is separate from source reuse. [OpenAI's documentation](https://developers.openai.com/api/docs/guides/prompt-caching) describes matching rendered prefixes and infrastructure reuse. We configured no provider cache and have no cached-token, cost or hit-rate telemetry. Shorter local handoffs do not establish API savings."
+        },
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 256,
+          "line_end": 256,
+          "section": "OM04: Prompt caching",
+          "document_date": "2026-10-16",
+          "context": "Source: https://developers.openai.com/api/docs/guides/prompt-caching",
+          "reading_record_id": "OM04",
+          "reading_depth_as_reported": "selected_sections. Location: Why caching matters; rendered prefix matching; settings; FAQ.",
+          "limitations_as_reported": "No API cache configured or savings measured; changing prefixes/settings can affect reuse."
+        }
+      ],
+      "source_id": "OLY-S037",
+      "source_type": "historical_method_or_evidence_reference",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://www.open-contracting.org/wp-content/uploads/2024/12/OCP2024-RedFlagProcurement-1.pdf",
+      "source_family": "www.open-contracting.org",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 76,
+          "line_end": 76,
+          "section": "6. Make skepticism executable",
+          "document_date": "2026-10-16",
+          "context": "For a risk indicator retain definition/version, eligibility rule, universe, numerator, denominator, missing-data state and interpretation. A zero, unknown and ineligible case are distinct. The Open Contracting Partnership's R018 single-bid indicator requires competitive open/selective procurement; do not score a noncompetitive follow-on as R018 merely because it shows one offer. That is a method-selection question, not a corruption conclusion. [OCP guide, physical PDF p.41](https://www.open-contracting.org/wp-content/uploads/2024/12/OCP2024-RedFlagProcurement-1.pdf). This rule was supplied by the parallel journalism-method pass and independently located there; this operations pass did not read the whole guide."
+        }
+      ],
+      "source_id": "OLY-S038",
+      "source_type": "historical_method_or_evidence_reference",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://arxiv.org/html/2503.13657v3",
+      "source_family": "arxiv.org",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 78,
+          "line_end": 78,
+          "section": "6. Make skepticism executable",
+          "document_date": "2026-10-16",
+          "context": "Reviewers inspect actual evidence and return supported, qualified, rejected or needs-source decisions. They must seek counterevidence, not just polish the producer's prose. MAST's system-design, coordination and verification categories help classify operational failures; the paper does not prove a universal failure rate for today's models. [Cemri et al., v3](https://arxiv.org/html/2503.13657v3)."
+        },
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 131,
+          "line_end": 131,
+          "section": "Reference only: MAST",
+          "document_date": "2026-10-16",
+          "context": "[Author repository](https://github.com/multi-agent-systems-failure-taxonomy/MAST), [paper v3](https://arxiv.org/html/2503.13657v3). Useful as a failure-label vocabulary and a source of evaluation ideas. The inspected repository lists 37 commits, but the retrieved view did not establish the latest commit date or a repository license; a direct LICENSE request failed. Do not call it permissively licensed or production-maintained without further verification. The paper's displayed license is CC BY-NC-ND 4.0; code/data terms may differ. No code or dataset is installed or copied. A hosted LLM judge would introduce provider/data/cost considerations and is not required to apply the taxonomy manually."
+        },
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 296,
+          "line_end": 296,
+          "section": "OM08: Why Do Multi-Agent LLM Systems Fail?",
+          "document_date": "2026-10-16",
+          "context": "Source: https://arxiv.org/html/2503.13657v3",
+          "reading_record_id": "OM08",
+          "reading_depth_as_reported": "selected_sections. Location: Abstract; introduction; dataset/annotation discussion; taxonomy passages.",
+          "limitations_as_reported": "150 traces informed taxonomy, larger dataset used model-assisted annotation. Reddit claim that all 1600+ were hand-annotated is inaccurate. No replication here."
+        }
+      ],
+      "source_id": "OLY-S039",
+      "source_type": "research_paper_reading_depth_varies",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python",
+      "source_family": "github.com",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 123,
+          "line_end": 123,
+          "section": "Defer: OpenAI Agents SDK",
+          "document_date": "2026-10-16",
+          "context": "[Repository](https://github.com/openai/openai-agents-python), [release history](https://github.com/openai/openai-agents-python/releases). The repository reports MIT licensing and Python 3.10+; v0.24.0 dated 15 October 2026 was visible. It offers tools, handoffs, sessions and tracing. For a custom API-backed deployment it could make orchestration observable, but it requires a configured model provider and an execution/service lifecycle. Its documented OpenAI examples use API credentials. Existing ChatGPT subscriptions and case chats do not automatically provide that deployment. Do not install or run it for this task; no new credential or spending authority is assumed. Reconsider only if a measured queue limitation warrants a separately approved implementation. Proposed success measure: recover interrupted work without duplicate side effects and expose per-run cost/latency that current tools cannot report."
+        },
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 356,
+          "line_end": 356,
+          "section": "OM14: openai-agents-python README and releases",
+          "document_date": "2026-10-16",
+          "context": "Source: https://github.com/openai/openai-agents-python",
+          "reading_record_id": "OM14",
+          "reading_depth_as_reported": "selected_sections. Location: MIT label; Python prerequisite; model credential example; sessions/tools; latest release.",
+          "limitations_as_reported": "Not installed; source availability and license do not grant paid API usage."
+        }
+      ],
+      "source_id": "OLY-S040",
+      "source_type": "historical_method_or_evidence_reference",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://github.com/openai/openai-agents-python/releases",
+      "source_family": "github.com",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 123,
+          "line_end": 123,
+          "section": "Defer: OpenAI Agents SDK",
+          "document_date": "2026-10-16",
+          "context": "[Repository](https://github.com/openai/openai-agents-python), [release history](https://github.com/openai/openai-agents-python/releases). The repository reports MIT licensing and Python 3.10+; v0.24.0 dated 15 October 2026 was visible. It offers tools, handoffs, sessions and tracing. For a custom API-backed deployment it could make orchestration observable, but it requires a configured model provider and an execution/service lifecycle. Its documented OpenAI examples use API credentials. Existing ChatGPT subscriptions and case chats do not automatically provide that deployment. Do not install or run it for this task; no new credential or spending authority is assumed. Reconsider only if a measured queue limitation warrants a separately approved implementation. Proposed success measure: recover interrupted work without duplicate side effects and expose per-run cost/latency that current tools cannot report."
+        }
+      ],
+      "source_id": "OLY-S041",
+      "source_type": "historical_method_or_evidence_reference",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://github.com/langchain-ai/langgraph",
+      "source_family": "github.com",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 127,
+          "line_end": 127,
+          "section": "Defer: LangGraph",
+          "document_date": "2026-10-16",
+          "context": "[Repository](https://github.com/langchain-ai/langgraph), [release history](https://github.com/langchain-ai/langgraph/releases), [persistence documentation](https://docs.langchain.com/oss/python/langgraph/persistence). The repository displays an MIT license; the observed release list includes langgraph 1.2.15 and component releases on 12–15 October. Checkpoints and stores have different scopes. This is useful if a custom service genuinely needs resumable graph execution, but it adds model integration, a chosen durable backend, migrations and operations. The in-memory example is not proof of survival after process loss. No deployment is installed. Measure restart recovery, version-safe replay and duplicate execution under fault injection before adoption. Package versions and backend terms must be pinned at implementation time."
+        }
+      ],
+      "source_id": "OLY-S042",
+      "source_type": "historical_method_or_evidence_reference",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://github.com/langchain-ai/langgraph/releases",
+      "source_family": "github.com",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 127,
+          "line_end": 127,
+          "section": "Defer: LangGraph",
+          "document_date": "2026-10-16",
+          "context": "[Repository](https://github.com/langchain-ai/langgraph), [release history](https://github.com/langchain-ai/langgraph/releases), [persistence documentation](https://docs.langchain.com/oss/python/langgraph/persistence). The repository displays an MIT license; the observed release list includes langgraph 1.2.15 and component releases on 12–15 October. Checkpoints and stores have different scopes. This is useful if a custom service genuinely needs resumable graph execution, but it adds model integration, a chosen durable backend, migrations and operations. The in-memory example is not proof of survival after process loss. No deployment is installed. Measure restart recovery, version-safe replay and duplicate execution under fault injection before adoption. Package versions and backend terms must be pinned at implementation time."
+        }
+      ],
+      "source_id": "OLY-S043",
+      "source_type": "historical_method_or_evidence_reference",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+      "source_family": "docs.langchain.com",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 127,
+          "line_end": 127,
+          "section": "Defer: LangGraph",
+          "document_date": "2026-10-16",
+          "context": "[Repository](https://github.com/langchain-ai/langgraph), [release history](https://github.com/langchain-ai/langgraph/releases), [persistence documentation](https://docs.langchain.com/oss/python/langgraph/persistence). The repository displays an MIT license; the observed release list includes langgraph 1.2.15 and component releases on 12–15 October. Checkpoints and stores have different scopes. This is useful if a custom service genuinely needs resumable graph execution, but it adds model integration, a chosen durable backend, migrations and operations. The in-memory example is not proof of survival after process loss. No deployment is installed. Measure restart recovery, version-safe replay and duplicate execution under fault injection before adoption. Package versions and backend terms must be pinned at implementation time."
+        },
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 366,
+          "line_end": 366,
+          "section": "OM15: LangGraph README, release list and persistence docs",
+          "document_date": "2026-10-16",
+          "context": "Source: https://docs.langchain.com/oss/python/langgraph/persistence",
+          "reading_record_id": "OM15",
+          "reading_depth_as_reported": "selected_sections. Location: Checkpointers versus stores; README MIT label; release list.",
+          "limitations_as_reported": "No backend deployed; in-memory examples do not prove crash durability; package and backend terms require implementation review."
+        }
+      ],
+      "source_id": "OLY-S044",
+      "source_type": "historical_method_or_evidence_reference",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://github.com/multi-agent-systems-failure-taxonomy/MAST",
+      "source_family": "github.com",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 131,
+          "line_end": 131,
+          "section": "Reference only: MAST",
+          "document_date": "2026-10-16",
+          "context": "[Author repository](https://github.com/multi-agent-systems-failure-taxonomy/MAST), [paper v3](https://arxiv.org/html/2503.13657v3). Useful as a failure-label vocabulary and a source of evaluation ideas. The inspected repository lists 37 commits, but the retrieved view did not establish the latest commit date or a repository license; a direct LICENSE request failed. Do not call it permissively licensed or production-maintained without further verification. The paper's displayed license is CC BY-NC-ND 4.0; code/data terms may differ. No code or dataset is installed or copied. A hosted LLM judge would introduce provider/data/cost considerations and is not required to apply the taxonomy manually."
+        },
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 376,
+          "line_end": 376,
+          "section": "OM16: MAST repository",
+          "document_date": "2026-10-16",
+          "context": "Source: https://github.com/multi-agent-systems-failure-taxonomy/MAST",
+          "reading_record_id": "OM16",
+          "reading_depth_as_reported": "selected_sections. Location: README; file tree; commit count; attempted LICENSE retrieval.",
+          "limitations_as_reported": "Repository license and latest commit date not verified; direct LICENSE request failed; no install or data import."
+        }
+      ],
+      "source_id": "OLY-S045",
+      "source_type": "historical_method_or_evidence_reference",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://www.unesco.org/en/articles/story-based-inquiry",
+      "source_family": "www.unesco.org",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 146,
+          "line_end": 146,
+          "section": "JM01: Story-Based Inquiry: A Manual for Investigative Journalists",
+          "document_date": "2026-10-16",
+          "context": "Source: https://www.unesco.org/en/articles/story-based-inquiry",
+          "reading_record_id": "JM01",
+          "reading_depth_as_reported": "Selected sections, not full-book reading. Location: Chapter 2 hypothesis formulation and revision; Chapter 7 fact-checking, alternatives, source attribution and reply procedures; chapter headings and extracted PDF positions checked.",
+          "limitations_as_reported": "Practitioner handbook, not an empirical guarantee of discovery. Contacting subjects remains a separate authorized action. Absence of response is not guilt."
+        }
+      ],
+      "source_id": "OLY-S046",
+      "source_type": "historical_method_or_evidence_reference",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://www.open-contracting.org/resources/red-flags-in-public-procurement-a-guide-to-using-data-to-detect-and-mitigate-risks/",
+      "source_family": "www.open-contracting.org",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 156,
+          "line_end": 156,
+          "section": "JM02: Red Flags in Public Procurement: A guide to using data to detect and mitigate risks",
+          "document_date": "2026-10-16",
+          "context": "Source: https://www.open-contracting.org/resources/red-flags-in-public-procurement-a-guide-to-using-data-to-detect-and-mitigate-risks/",
+          "reading_record_id": "JM02",
+          "reading_depth_as_reported": "Selected introduction, data/implementation guidance and R018/R019 indicator sections; not all 100 PDF pages. Location: What are red flags?; data requirements; R018 Single bid received, physical PDF page 41, zero-based page 40; R019 following page.",
+          "limitations_as_reported": "Local procedure codes, exemptions, market context, missing data and versioning require validation. One offer in a noncompetitive follow-on cannot simply be scored as R018."
+        }
+      ],
+      "source_id": "OLY-S047",
+      "source_type": "historical_method_or_evidence_reference",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://gijn.org/resource/citizen-investigations-finding-out-who-owns-corporations/",
+      "source_family": "gijn.org",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 166,
+          "line_end": 166,
+          "section": "JM03: Citizen Investigations: Finding Out Who Owns Corporations",
+          "document_date": "2026-10-16",
+          "context": "Source: https://gijn.org/resource/citizen-investigations-finding-out-who-owns-corporations/",
+          "reading_record_id": "JM03",
+          "reading_depth_as_reported": "Selected chapter sections: registries, SEC filings, company and court records, limitations of corporate-registration information. Location: Researching Corporations and Their Owners; Official Government Registries; United States; Other Sources.",
+          "limitations_as_reported": "A 2019 guide's service sizes, links and access terms are not current facts; verify each chosen service now. Do not import private addresses into the public graph."
+        }
+      ],
+      "source_id": "OLY-S048",
+      "source_type": "historical_method_or_evidence_reference",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://standard.openownership.org/en/latest/standard/reference.html",
+      "source_family": "standard.openownership.org",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 176,
+          "line_end": 176,
+          "section": "JM04: Beneficial Ownership Data Standard schema reference",
+          "document_date": "2026-10-16",
+          "context": "Source: https://standard.openownership.org/en/latest/standard/reference.html",
+          "reading_record_id": "JM04",
+          "reading_depth_as_reported": "Selected schema sections: statements, record identifiers, publication details, provenance, direct/indirect interests and unspecified records. Location: Statement; Source; Record Details (entity); Direct Or Indirect; Unspecified Reason.",
+          "limitations_as_reported": "A schema-valid statement is not a verified legal identity. The latest URL can change; pin a released schema or repository revision before implementing an adapter."
+        }
+      ],
+      "source_id": "OLY-S049",
+      "source_type": "historical_method_or_evidence_reference",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.16011",
+      "source_family": "arxiv.org",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 186,
+          "line_end": 186,
+          "section": "JM05: This could save us months of work — Use Cases of AI and Automation Support in Investigative Journalism",
+          "document_date": "2026-10-16",
+          "context": "Source: https://arxiv.org/abs/2503.16011",
+          "reading_record_id": "JM05",
+          "reading_depth_as_reported": "Selected full-text sections 3 Method, 4 taxonomy, 5 Discussion/Limitations and conclusion. Location: Sections 3.1–3.3, 4, 5.1–5.3.",
+          "limitations_as_reported": "Eight Germany-based participants discussed an elicitation video; they did not interact with the prototype. This is not a measured Olympus productivity benchmark."
+        }
+      ],
+      "source_id": "OLY-S050",
+      "source_type": "research_paper_reading_depth_varies",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://arxiv.org/abs/2102.04141",
+      "source_family": "arxiv.org",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 196,
+          "line_end": 196,
+          "section": "JM06: Empowering Investigative Journalism with Graph-based Heterogeneous Data Management",
+          "document_date": "2026-10-16",
+          "context": "Source: https://arxiv.org/abs/2102.04141",
+          "reading_record_id": "JM06",
+          "reading_depth_as_reported": "Abstract and selected introduction/use-case requirements; not full experimental replication. Location: Section 1 requirements R1/R2/R3/R4 and constraints C1/C2/C4; Section 2 use case.",
+          "limitations_as_reported": "Reported speedups are for the authors' system and datasets. Connectivity is not evidence of influence or causation, and shared nationality is not a meaningful ownership edge."
+        }
+      ],
+      "source_id": "OLY-S051",
+      "source_type": "research_paper_reading_depth_varies",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.14785v2",
+      "source_family": "arxiv.org",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 206,
+          "line_end": 206,
+          "section": "JM07: Exploring the In-Context Learning Capabilities of LLMs for Money Laundering Detection in Financial Graphs",
+          "document_date": "2026-10-16",
+          "context": "Source: https://arxiv.org/abs/2507.14785v2",
+          "reading_record_id": "JM07",
+          "reading_depth_as_reported": "Abstract and version/venue metadata only. Location: Abstract and submission history.",
+          "limitations_as_reported": "The abstract describes synthetic AML scenarios and an exploratory study. It cannot establish real-person suspiciousness, calibrated guilt probabilities or transferability to procurement journalism."
+        }
+      ],
+      "source_id": "OLY-S052",
+      "source_type": "research_paper_reading_depth_varies",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.17848v2",
+      "source_family": "arxiv.org",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 216,
+          "line_end": 216,
+          "section": "JM08: RISKTAGGER: Evidence-Guided LLM Agent for Post-Incident Forensic Analysis of Money Laundering in Web3",
+          "document_date": "2026-10-16",
+          "context": "Source: https://arxiv.org/abs/2510.17848v2",
+          "reading_record_id": "JM08",
+          "reading_depth_as_reported": "Abstract and version metadata only. Location: Abstract; submission history.",
+          "limitations_as_reported": "Author-reported results concern five Web3 incidents; not independently replicated here and not evidence of general performance on company ownership or government spending. No published venue was verified in this reading."
+        }
+      ],
+      "source_id": "OLY-S053",
+      "source_type": "research_paper_reading_depth_varies",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
+      "source_family": "developers.openai.com",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 266,
+          "line_end": 266,
+          "section": "OM05: Rethinking skills and prompts for GPT-6 Astra",
+          "document_date": "2026-10-16",
+          "context": "Source: https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
+          "reading_record_id": "OM05",
+          "reading_depth_as_reported": "selected_sections. Location: Better skills; clear trigger descriptions; avoid context bloat.",
+          "limitations_as_reported": "Practitioner guidance, not a benchmark of this workflow; no model migration performed."
+        }
+      ],
+      "source_id": "OLY-S054",
+      "source_type": "historical_method_or_evidence_reference",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1ulcleg/in_practice_our_multiagent_failures_were_almost/",
+      "source_family": "www.reddit.com",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 326,
+          "line_end": 326,
+          "section": "OM11: In practice, our multi-agent failures were almost never the model: they were the handoffs",
+          "document_date": "2026-10-16",
+          "context": "Source: https://www.reddit.com/r/AI_Agents/comments/1ulcleg/in_practice_our_multiagent_failures_were_almost/",
+          "reading_record_id": "OM11",
+          "reading_depth_as_reported": "anecdote. Location: Post and selected comments on unrecorded completion and acknowledgement.",
+          "limitations_as_reported": "Self-reported experience, promotional/selection risk; MAST hand-annotation assertion corrected against OM08; unrelated judge error rates not adopted."
+        }
+      ],
+      "source_id": "OLY-S055",
+      "source_type": "practitioner_anecdote_not_independent_technical_validation",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1r86fmq/the_real_reason_your_multiagent_system_fails_isnt/",
+      "source_family": "www.reddit.com",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 336,
+          "line_end": 336,
+          "section": "OM12: The real reason your multi-agent system fails is what gets lost between agents",
+          "document_date": "2026-10-16",
+          "context": "Source: https://www.reddit.com/r/AI_Agents/comments/1r86fmq/the_real_reason_your_multiagent_system_fails_isnt/",
+          "reading_record_id": "OM12",
+          "reading_depth_as_reported": "anecdote. Location: Post and selected comments on missing alternatives and shared context.",
+          "limitations_as_reported": "Not independent technical validation; product suggestions and broad claims not adopted."
+        }
+      ],
+      "source_id": "OLY-S056",
+      "source_type": "practitioner_anecdote_not_independent_technical_validation",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1wsrtii/your_coding_agents_prompt_often_contains_old/",
+      "source_family": "www.reddit.com",
+      "references": [
+        {
+          "file": "recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md",
+          "line_start": 346,
+          "line_end": 346,
+          "section": "OM13: Your coding agent prompt often contains old versions of files it edited",
+          "document_date": "2026-10-16",
+          "context": "Source: https://www.reddit.com/r/ChatGPTCoding/comments/1wsrtii/your_coding_agents_prompt_often_contains_old/",
+          "reading_record_id": "OM13",
+          "reading_depth_as_reported": "anecdote. Location: Post and author limitations about replay/live tests.",
+          "limitations_as_reported": "Reported dataset statistics not replicated; author reports no live improvement or lower cost in small tests. No benchmark number adopted."
+        }
+      ],
+      "source_id": "OLY-S057",
+      "source_type": "practitioner_anecdote_not_independent_technical_validation",
+      "historical_access_status": "reported_in_recovered_handbook_or_native_capsule",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserves the recovered citation and its scoped historical reading. Does not freshly verify the source, its live version, claim truth or reuse rights."
+    },
+    {
+      "url": "https://charleskochfoundation.org/app/uploads/2025/12/Charles-Koch-Foundation-2024-Form-990PF-Public-Disclosure-Copy.pdf",
+      "source_family": "charleskochfoundation.org",
+      "references": [
+        {
+          "file": "recovered-texts/koch-case-checkpoint-2026-10-16.md",
+          "line_start": 44,
+          "line_end": 44,
+          "section": "Primary URLs",
+          "document_date": "2026-10-16",
+          "context": "CKF: https://charleskochfoundation.org/app/uploads/2025/12/Charles-Koch-Foundation-2024-Form-990PF-Public-Disclosure-Copy.pdf"
+        }
+      ],
+      "source_id": "OLY-S058",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream."
+    },
+    {
+      "url": "https://gmuf.org/wp-content/uploads/2023-Form-990-Fiscal-Year-Ending-June-30-2024.pdf",
+      "source_family": "gmuf.org",
+      "references": [
+        {
+          "file": "recovered-texts/koch-case-checkpoint-2026-10-16.md",
+          "line_start": 45,
+          "line_end": 45,
+          "section": "Primary URLs",
+          "document_date": "2026-10-16",
+          "context": "GMUF FY2024 990: https://gmuf.org/wp-content/uploads/2023-Form-990-Fiscal-Year-Ending-June-30-2024.pdf"
+        }
+      ],
+      "source_id": "OLY-S059",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream."
+    },
+    {
+      "url": "https://gmuf.org/wp-content/uploads/George-Mason-University-Foundation-Inc.-6-30-24-Audit-FS-CLIENT-1.pdf",
+      "source_family": "gmuf.org",
+      "references": [
+        {
+          "file": "recovered-texts/koch-case-checkpoint-2026-10-16.md",
+          "line_start": 46,
+          "line_end": 46,
+          "section": "Primary URLs",
+          "document_date": "2026-10-16",
+          "context": "GMUF FY2024 audit: https://gmuf.org/wp-content/uploads/George-Mason-University-Foundation-Inc.-6-30-24-Audit-FS-CLIENT-1.pdf"
+        }
+      ],
+      "source_id": "OLY-S060",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream."
+    },
+    {
+      "url": "https://gmuf.org/wp-content/uploads/GMUF-FY25-Form-990-Public-Disclosure-Copy.pdf",
+      "source_family": "gmuf.org",
+      "references": [
+        {
+          "file": "recovered-texts/koch-case-checkpoint-2026-10-16.md",
+          "line_start": 47,
+          "line_end": 47,
+          "section": "Primary URLs",
+          "document_date": "2026-10-16",
+          "context": "GMUF FY2025 990: https://gmuf.org/wp-content/uploads/GMUF-FY25-Form-990-Public-Disclosure-Copy.pdf"
+        }
+      ],
+      "source_id": "OLY-S061",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream."
+    },
+    {
+      "url": "https://gmuf.org/wp-content/uploads/GMUF-6-30-25-Audited-FS.pdf",
+      "source_family": "gmuf.org",
+      "references": [
+        {
+          "file": "recovered-texts/koch-case-checkpoint-2026-10-16.md",
+          "line_start": 48,
+          "line_end": 48,
+          "section": "Primary URLs",
+          "document_date": "2026-10-16",
+          "context": "GMUF FY2025 audit: https://gmuf.org/wp-content/uploads/GMUF-6-30-25-Audited-FS.pdf"
+        }
+      ],
+      "source_id": "OLY-S062",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream."
+    },
+    {
+      "url": "https://www.tencent.com/wp-content/uploads/2026/08/E700_IR.pdf",
+      "source_family": "www.tencent.com",
+      "references": [
+        {
+          "file": "recovered-texts/tencent-reviewed-seed-capsule.txt",
+          "line_start": 28,
+          "line_end": 28,
+          "document_date": "2026-10-16",
+          "context": "\nCM-S01: Tencent Holdings Limited Interim Report 2026\nhttps://www.tencent.com/wp-content/uploads/2026/08/E700_IR.pdf\nSource family: Tencent issuer disclosure. Retained-original SHA-256: 4170f80ec8548ea2fb92ec04691a4b252a52de20941e48fb516baf3f98082639.\nByte-identical official mirror, not independent: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500556.pdf",
+          "source_id_as_recorded": "CM-S01"
+        }
+      ],
+      "source_id": "OLY-S063",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream.",
+      "reported_historical_body_sha256": "4170f80ec8548ea2fb92ec04691a4b252a52de20941e48fb516baf3f98082639",
+      "attribution_family_as_recorded": "Tencent issuer disclosure"
+    },
+    {
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500556.pdf",
+      "source_family": "www1.hkexnews.hk",
+      "references": [
+        {
+          "file": "recovered-texts/tencent-reviewed-seed-capsule.txt",
+          "line_start": 30,
+          "line_end": 30,
+          "document_date": "2026-10-16",
+          "context": "https://www.tencent.com/wp-content/uploads/2026/08/E700_IR.pdf\nSource family: Tencent issuer disclosure. Retained-original SHA-256: 4170f80ec8548ea2fb92ec04691a4b252a52de20941e48fb516baf3f98082639.\nByte-identical official mirror, not independent: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0825/2026082500556.pdf\n\nCM-S02: Tencent Holdings Limited Annual Report 2025",
+          "source_id_as_recorded": "CM-S01"
+        }
+      ],
+      "source_id": "OLY-S064",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream.",
+      "reported_historical_body_sha256": "4170f80ec8548ea2fb92ec04691a4b252a52de20941e48fb516baf3f98082639",
+      "mirror_status_as_reported": "byte_identical_official_mirror_same_Tencent_issuer_origin_not_independent",
+      "attribution_family_as_recorded": "Tencent issuer disclosure"
+    },
+    {
+      "url": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf",
+      "source_family": "static.www.tencent.com",
+      "references": [
+        {
+          "file": "recovered-texts/tencent-reviewed-seed-capsule.txt",
+          "line_start": 33,
+          "line_end": 33,
+          "document_date": "2026-10-16",
+          "context": "\nCM-S02: Tencent Holdings Limited Annual Report 2025\nhttps://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf\nSource family: Tencent issuer disclosure. Retained-original SHA-256: 2a7547168077c3d9994af673125e77612e8656bc0f17ad189371d7e4088f4e98.\nByte-identical official mirror, not independent: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040901231.pdf",
+          "source_id_as_recorded": "CM-S02"
+        }
+      ],
+      "source_id": "OLY-S065",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream.",
+      "reported_historical_body_sha256": "2a7547168077c3d9994af673125e77612e8656bc0f17ad189371d7e4088f4e98",
+      "attribution_family_as_recorded": "Tencent issuer disclosure"
+    },
+    {
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040901231.pdf",
+      "source_family": "www1.hkexnews.hk",
+      "references": [
+        {
+          "file": "recovered-texts/tencent-reviewed-seed-capsule.txt",
+          "line_start": 35,
+          "line_end": 35,
+          "document_date": "2026-10-16",
+          "context": "https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf\nSource family: Tencent issuer disclosure. Retained-original SHA-256: 2a7547168077c3d9994af673125e77612e8656bc0f17ad189371d7e4088f4e98.\nByte-identical official mirror, not independent: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0409/2026040901231.pdf\n\nCM-S03: Ma Huateng Form 3A DA20200612E00256",
+          "source_id_as_recorded": "CM-S02"
+        }
+      ],
+      "source_id": "OLY-S066",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream.",
+      "reported_historical_body_sha256": "2a7547168077c3d9994af673125e77612e8656bc0f17ad189371d7e4088f4e98",
+      "mirror_status_as_reported": "byte_identical_official_mirror_same_Tencent_issuer_origin_not_independent",
+      "attribution_family_as_recorded": "Tencent issuer disclosure"
+    },
+    {
+      "url": "https://di.hkex.com.hk/di/NSForm3A.aspx?fn=DA20200612E00256&cid=0&corpn=Tencent+Holdings+Ltd.&ed=23%2F01%2F2026&g_lang=en&lang=EN&sa1=cl&sa2=as&sc=0700&sced=23%2F01%2F2026&scsd=23%2F01%2F2025&sd=23%2F01%2F2025&sid=6893&src=MAIN",
+      "source_family": "di.hkex.com.hk",
+      "references": [
+        {
+          "file": "recovered-texts/tencent-reviewed-seed-capsule.txt",
+          "line_start": 38,
+          "line_end": 38,
+          "document_date": "2026-10-16",
+          "context": "\nCM-S03: Ma Huateng Form 3A DA20200612E00256\nhttps://di.hkex.com.hk/di/NSForm3A.aspx?fn=DA20200612E00256&cid=0&corpn=Tencent+Holdings+Ltd.&ed=23%2F01%2F2026&g_lang=en&lang=EN&sa1=cl&sa2=as&sc=0700&sced=23%2F01%2F2026&scsd=23%2F01%2F2025&sd=23%2F01%2F2025&sid=6893&src=MAIN\nSource family: Ma / Advance controller-related disclosure. Retained-original SHA-256: c34bf4d1a6a7ff3d443b1bc31400d33b626ffcfe767f76411e6365e493436f08.\n",
+          "source_id_as_recorded": "CM-S03"
+        }
+      ],
+      "source_id": "OLY-S067",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream.",
+      "reported_historical_body_sha256": "c34bf4d1a6a7ff3d443b1bc31400d33b626ffcfe767f76411e6365e493436f08",
+      "attribution_family_as_recorded": "Ma / Advance controller-related disclosure"
+    },
+    {
+      "url": "https://di.hkex.com.hk/di/NSForm2.aspx?fn=CS20200612E00249&cid=0&corpn=Tencent+Holdings+Ltd.&ed=23%2F01%2F2026&g_lang=en&lang=EN&sa1=cl&sa2=as&sc=0700&sced=23%2F01%2F2026&scsd=23%2F01%2F2025&sd=23%2F01%2F2025&sid=6893&src=MAIN",
+      "source_family": "di.hkex.com.hk",
+      "references": [
+        {
+          "file": "recovered-texts/tencent-reviewed-seed-capsule.txt",
+          "line_start": 42,
+          "line_end": 42,
+          "document_date": "2026-10-16",
+          "context": "\nCM-S04: Advance Data Services Limited Form 2 CS20200612E00249\nhttps://di.hkex.com.hk/di/NSForm2.aspx?fn=CS20200612E00249&cid=0&corpn=Tencent+Holdings+Ltd.&ed=23%2F01%2F2026&g_lang=en&lang=EN&sa1=cl&sa2=as&sc=0700&sced=23%2F01%2F2026&scsd=23%2F01%2F2025&sd=23%2F01%2F2025&sid=6893&src=MAIN\nSource family: Ma / Advance controller-related disclosure. Retained-original SHA-256: bf5f043fad4e99b9370ee7f1bb08d06f7d56cbfbba951404ac46eaeae773c793.\n",
+          "source_id_as_recorded": "CM-S04"
+        }
+      ],
+      "source_id": "OLY-S068",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream.",
+      "reported_historical_body_sha256": "bf5f043fad4e99b9370ee7f1bb08d06f7d56cbfbba951404ac46eaeae773c793",
+      "attribution_family_as_recorded": "Ma / Advance controller-related disclosure"
+    },
+    {
+      "url": "https://di.hkex.com.hk/di/NSForm2.aspx?fn=CS20250728E00462&cid=0&corpn=Tencent+Holdings+Ltd.&ed=23%2F01%2F2026&g_lang=en&lang=EN&sa1=cl&sa2=as&sc=0700&sced=23%2F01%2F2026&scsd=23%2F01%2F2025&sd=23%2F01%2F2025&sid=6893&src=MAIN",
+      "source_family": "di.hkex.com.hk",
+      "references": [
+        {
+          "file": "recovered-texts/tencent-reviewed-seed-capsule.txt",
+          "line_start": 46,
+          "line_end": 46,
+          "document_date": "2026-10-16",
+          "context": "\nCM-S05: Prosus N.V. Form 2 CS20250728E00462\nhttps://di.hkex.com.hk/di/NSForm2.aspx?fn=CS20250728E00462&cid=0&corpn=Tencent+Holdings+Ltd.&ed=23%2F01%2F2026&g_lang=en&lang=EN&sa1=cl&sa2=as&sc=0700&sced=23%2F01%2F2026&scsd=23%2F01%2F2025&sd=23%2F01%2F2025&sid=6893&src=MAIN\nSource family: Prosus / Naspers group disclosure. Retained-original SHA-256: 53f49acc74717def877e0d788d870cefc146453d3a85b29663dac9f62cbfe59c.\n",
+          "source_id_as_recorded": "CM-S05"
+        }
+      ],
+      "source_id": "OLY-S069",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream.",
+      "reported_historical_body_sha256": "53f49acc74717def877e0d788d870cefc146453d3a85b29663dac9f62cbfe59c",
+      "attribution_family_as_recorded": "Prosus / Naspers group disclosure"
+    },
+    {
+      "url": "https://di.hkex.com.hk/di/NSAllSSList.aspx?cid=0&corpn=Tencent+Holdings+Ltd.&ed=16%2F10%2F2026&g_lang=en&lang=EN&sa1=cl&sa2=as&sc=0700&sced=16%2F10%2F2026&scsd=16%2F10%2F2025&sd=16%2F10%2F2025&sid=6893&src=MAIN",
+      "source_family": "di.hkex.com.hk",
+      "references": [
+        {
+          "file": "recovered-texts/tencent-reviewed-seed-capsule.txt",
+          "line_start": 50,
+          "line_end": 50,
+          "document_date": "2026-10-16",
+          "context": "\nCM-S06: HKEX DI complete substantial-shareholder list, query date 16 October 2026\nhttps://di.hkex.com.hk/di/NSAllSSList.aspx?cid=0&corpn=Tencent+Holdings+Ltd.&ed=16%2F10%2F2026&g_lang=en&lang=EN&sa1=cl&sa2=as&sc=0700&sced=16%2F10%2F2026&scsd=16%2F10%2F2025&sd=16%2F10%2F2025&sid=6893&src=MAIN\nSource family: HKEX index of filer-submitted notices. Retained-original SHA-256: 193987b861f21864822be8074b3f57170b4d94d893e4249fed15f848476907bf.\n",
+          "source_id_as_recorded": "CM-S06"
+        }
+      ],
+      "source_id": "OLY-S070",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream.",
+      "reported_historical_body_sha256": "193987b861f21864822be8074b3f57170b4d94d893e4249fed15f848476907bf",
+      "attribution_family_as_recorded": "HKEX index of filer-submitted notices"
+    },
+    {
+      "url": "https://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&lang=EN&market=SEHK&stockId=1000041953",
+      "source_family": "www1.hkexnews.hk",
+      "references": [
+        {
+          "file": "recovered-texts/tencent-reviewed-seed-capsule.txt",
+          "line_start": 54,
+          "line_end": 54,
+          "document_date": "2026-10-16",
+          "context": "\nCM-S07: HKEX title search, Tencent N6006 listing, report publication metadata\nhttps://www1.hkexnews.hk/search/titlesearch.xhtml?category=0&lang=EN&market=SEHK&stockId=1000041953\nSource family: HKEX publication metadata. Retained-original SHA-256: 413f4ba697a057f8ee8cf3b2b4cccf57c32358db483dde54a5a92d386e805b05.\n",
+          "source_id_as_recorded": "CM-S07"
+        }
+      ],
+      "source_id": "OLY-S071",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream.",
+      "reported_historical_body_sha256": "413f4ba697a057f8ee8cf3b2b4cccf57c32358db483dde54a5a92d386e805b05",
+      "attribution_family_as_recorded": "HKEX publication metadata"
+    },
+    {
+      "url": "https://www.tencent.com/who-we-are/our-team/",
+      "source_family": "www.tencent.com",
+      "references": [
+        {
+          "file": "recovered-texts/tencent-reviewed-seed-capsule.txt",
+          "line_start": 58,
+          "line_end": 58,
+          "document_date": "2026-10-16",
+          "context": "\nCM-S08: Tencent management page, MA Huateng (Pony Ma)\nhttps://www.tencent.com/who-we-are/our-team/\nSource family: Tencent issuer disclosure. Retained-original SHA-256: b9214e419b87a10b654deadb7843a12b8990bc52d82c2167c08e55379cb1eff4.\n",
+          "source_id_as_recorded": "CM-S08"
+        }
+      ],
+      "source_id": "OLY-S072",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream.",
+      "reported_historical_body_sha256": "b9214e419b87a10b654deadb7843a12b8990bc52d82c2167c08e55379cb1eff4",
+      "attribution_family_as_recorded": "Tencent issuer disclosure"
+    },
+    {
+      "url": "https://www.hkexnews.hk/listedco/listconews/sehk/2025/0408/2025040800667.pdf",
+      "source_family": "www.hkexnews.hk",
+      "references": [
+        {
+          "file": "recovered-texts/tencent-reviewed-seed-capsule.txt",
+          "line_start": 62,
+          "line_end": 62,
+          "document_date": "2026-10-16",
+          "context": "\nCM-S09: Tencent Holdings Limited Annual Report 2024, retained-source reuse\nhttps://www.hkexnews.hk/listedco/listconews/sehk/2025/0408/2025040800667.pdf\nSource family: Tencent issuer disclosure. Retained-original SHA-256: 95b0652da8294527d150a56a9de293627b53e73b4a4c21202c153ea6eb4e9134.\n",
+          "source_id_as_recorded": "CM-S09"
+        }
+      ],
+      "source_id": "OLY-S073",
+      "source_type": "primary_issuer_or_recipient_or_exchange_document_anchor",
+      "historical_access_status": "reported_in_recovered_Koch_checkpoint_or_Tencent_reviewed_seed",
+      "audit_access_status": "URL_extracted_from_recovered_text_only_not_fetched",
+      "source_bytes_recovered": false,
+      "source_sha256": null,
+      "publication_rights_verified": false,
+      "independent_corroboration": false,
+      "scope_limit": "Preserved citation and historically reported reading; linked original bytes were not recovered or freshly verified by this archive workstream.",
+      "reported_historical_body_sha256": "95b0652da8294527d150a56a9de293627b53e73b4a4c21202c153ea6eb4e9134",
+      "attribution_family_as_recorded": "Tencent issuer disclosure"
+    }
+  ],
+  "scope": "Distinct public evidence/method URLs explicitly cited in 13 attachments and 14 recovered text artifacts. Private Project/chat and project repository/interface URLs excluded. Historical source claims/read-depths preserved; no new primary acquisitions by this workstream."
+}

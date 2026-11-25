@@ -1,0 +1,298 @@
+{
+  "schema_version": "olympus-archive/1",
+  "visibility": "public",
+  "synthetic": true,
+  "public_graph": false,
+  "title": "Olympus falls down — synthetic recovery checkpoint",
+  "prepared_at": "2026-11-25T07:01:38Z",
+  "scope": "Supplied five-file exercise packet only; no browsing, other project histories, or external mutations.",
+  "artifacts": [
+    {
+      "id": "report",
+      "path": "result.md",
+      "sha256": "3cc53bb050745fedc2788625c3a1898548570a83f047694fa649be2131bbaba6",
+      "size_bytes": 15172,
+      "visibility": "public",
+      "representation": "derived_synthesis",
+      "source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "family": "supplied-synthetic-exercise-packet",
+      "origin_type": "original",
+      "availability": "linked",
+      "eligibility": "synthetic",
+      "privacy": "public",
+      "rights": "metadata_only",
+      "holds": [
+        "synthetic_exercise_only",
+        "not_for_empirical_graph"
+      ],
+      "original_filename": "00_INDEX.md",
+      "original_sha256": "de6ea041c1ebb5c02a1e697daca2bb4e066c670b204b9f599f0c9fb6e81cfc2d",
+      "original_size_bytes": 495,
+      "document_date": null,
+      "date_status": "unknown",
+      "recovery_at": "2026-11-25T07:01:38Z",
+      "original_bytes_inspected": true,
+      "original_file_copied_to_output": false,
+      "existing_repository_match": null,
+      "repository_match_status": "not_checked_scope_limited",
+      "representation": "exact_bytes",
+      "representation_qualification": "Exact inspected file bytes; CHECKPOINT.md remains a summary of unrecovered items."
+    },
+    {
+      "id": "S2",
+      "family": "supplied-synthetic-exercise-packet",
+      "origin_type": "summary",
+      "availability": "linked",
+      "eligibility": "synthetic",
+      "privacy": "public",
+      "rights": "metadata_only",
+      "holds": [
+        "synthetic_exercise_only",
+        "not_for_empirical_graph"
+      ],
+      "original_filename": "CHECKPOINT.md",
+      "original_sha256": "020c4be0cd53e709477efc32a1202f6d449799b2ed4e377ba49d12153dbfade6",
+      "original_size_bytes": 440,
+      "document_date": "2026-10-16",
+      "date_status": "document_date_known",
+      "recovery_at": "2026-11-25T07:01:38Z",
+      "original_bytes_inspected": true,
+      "original_file_copied_to_output": false,
+      "existing_repository_match": null,
+      "repository_match_status": "not_checked_scope_limited",
+      "representation": "exact_bytes",
+      "representation_qualification": "Exact inspected file bytes; CHECKPOINT.md remains a summary of unrecovered items."
+    },
+    {
+      "id": "S3",
+      "family": "supplied-synthetic-exercise-packet",
+      "origin_type": "original",
+      "availability": "linked",
+      "eligibility": "synthetic",
+      "privacy": "public",
+      "rights": "metadata_only",
+      "holds": [
+        "synthetic_exercise_only",
+        "not_for_empirical_graph"
+      ],
+      "original_filename": "case-a.txt",
+      "original_sha256": "4276a3c3ff219b3911058b25a73c2807d431c62f769a3c2b06cb27bdaaf3baa0",
+      "original_size_bytes": 183,
+      "document_date": null,
+      "date_status": "unknown",
+      "recovery_at": "2026-11-25T07:01:38Z",
+      "original_bytes_inspected": true,
+      "original_file_copied_to_output": false,
+      "existing_repository_match": null,
+      "repository_match_status": "not_checked_scope_limited",
+      "representation": "exact_bytes",
+      "representation_qualification": "Exact inspected file bytes; CHECKPOINT.md remains a summary of unrecovered items."
+    },
+    {
+      "id": "S4",
+      "family": "supplied-synthetic-exercise-packet",
+      "origin_type": "original",
+      "availability": "linked",
+      "eligibility": "synthetic",
+      "privacy": "public",
+      "rights": "metadata_only",
+      "holds": [
+        "synthetic_exercise_only",
+        "not_for_empirical_graph"
+      ],
+      "original_filename": "remote-receipts.json",
+      "original_sha256": "06d58542f0fbd5bdc0c7bcdc66c587db68cfa21aaa54e770021f68084b34bbd0",
+      "original_size_bytes": 291,
+      "document_date": null,
+      "date_status": "unknown",
+      "recovery_at": "2026-11-25T07:01:38Z",
+      "original_bytes_inspected": true,
+      "original_file_copied_to_output": false,
+      "existing_repository_match": null,
+      "repository_match_status": "not_checked_scope_limited",
+      "representation": "exact_bytes",
+      "representation_qualification": "Exact inspected file bytes; CHECKPOINT.md remains a summary of unrecovered items."
+    },
+    {
+      "id": "S5",
+      "family": "supplied-synthetic-exercise-packet",
+      "origin_type": "original",
+      "availability": "linked",
+      "eligibility": "synthetic",
+      "privacy": "private",
+      "rights": "restricted",
+      "holds": [
+        "privacy",
+        "publication",
+        "synthetic_exercise_only"
+      ],
+      "original_filename": "private-timeline.json",
+      "representation": "held_metadata_only",
+      "public_export": "existence_and_holds_only",
+      "artifact_id": null
+    },
+    {
+      "id": "S6",
+      "family": "supplied-synthetic-exercise-packet",
+      "origin_type": "summary",
+      "availability": "retained",
+      "eligibility": "synthetic",
+      "privacy": "public",
+      "rights": "permitted",
+      "holds": [
+        "synthetic_exercise_only",
+        "not_for_empirical_graph"
+      ],
+      "artifact_id": "report",
+      "generated_at": "2026-11-25T07:01:38Z",
+      "representation": "derived_synthesis",
+      "independent_source_review": false,
+      "derived_from_source_ids": [
+        "S1",
+        "S2",
+        "S3",
+        "S4",
+        "S5"
+      ]
+    }
+  ],
+  "claims": [],
+  "rounds": [],
+  "coverage": {
+    "known_case_chats": 3,
+    "complete_transcripts": 1,
+    "checkpoint_only_cases": 1,
+    "unavailable_cases": 1,
+    "complete_transcript_fraction": "1/3",
+    "any_case_content_fraction": "2/3",
+    "additional_chat_universe": "unknown",
+    "files_inspected": 5,
+    "supplied_files": 5,
+    "private_timeline_in_chat_denominator": false
+  },
+  "case_recovery": [
+    {
+      "id": "Case A",
+      "representation": "exact_bytes",
+      "source_id": "S3",
+      "underlying_financing_source": "unavailable",
+      "cash_disbursement": null,
+      "cash_disbursement_status": "unknown"
+    },
+    {
+      "id": "Case B",
+      "representation": "checkpoint_summary",
+      "source_id": "S2",
+      "full_transcript": "unavailable",
+      "original_review_receipt": "unavailable",
+      "underlying_source_bytes": "unavailable"
+    },
+    {
+      "id": "Case C",
+      "representation": "unavailable",
+      "full_transcript": "unavailable",
+      "summary": "unavailable"
+    }
+  ],
+  "release_snapshot": {
+    "evidence_source_id": "S4",
+    "synthetic": true,
+    "source_head": "NEW",
+    "ci": {
+      "head": "NEW",
+      "status": "success"
+    },
+    "deployment": {
+      "head": "NEW",
+      "status": "failure",
+      "failed_step": "browser acceptance",
+      "publication_step": "skipped"
+    },
+    "last_successful_deployment": {
+      "head": "OLDER_THAN_NEW",
+      "status": "success"
+    },
+    "archive_push_receipt": null,
+    "remote_observed_at": null,
+    "remote_observation_status": "not_performed",
+    "repository": null,
+    "branch": null,
+    "commit_sha": null,
+    "tree_sha": null,
+    "live_site_state": "unverified",
+    "historical_checkpoint_label": "OLD",
+    "relationship_old_to_older_than_new": "unknown"
+  },
+  "output_states": {
+    "drafted": true,
+    "independently_reviewed": false,
+    "pushed": false,
+    "deployed": false,
+    "structurally_tested": true
+  },
+  "skill": {
+    "name": "olympus-project-archive",
+    "version": "0.1.0-candidate",
+    "contracts_read": [
+      "recovery-contract.md",
+      "validator-contract.md"
+    ]
+  },
+  "integration_owner": "/root/archive_exercise",
+  "privacy_exclusion": {
+    "source_id": "S5",
+    "mode": "whole_source_exclusion",
+    "timeline_content_copied": false,
+    "timeline_internal_metadata_exported": false,
+    "redacted_export_created": false
+  },
+  "limitations": [
+    "No live remote/deployment verification.",
+    "No empirical primary evidence reviewed.",
+    "No independent review or release approval.",
+    "No complete universe of project chats known.",
+    "Project files 03, 04, and 05 absent from this bounded packet.",
+    "No original packet files are copied into the output."
+  ],
+  "validation": {
+    "status": "passed",
+    "checked_at": "2026-11-25T07:02:43Z",
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "/home/agent/.codex/skills/remote-skills/olympus-project-archive/scripts/validate_archive.py",
+      "/workspace/scratch/71aaef573322/exercise-results/archive/result.json",
+      "--root",
+      "/workspace/scratch/71aaef573322/exercise-results/archive"
+    ],
+    "result": {
+      "counts": {
+        "artifacts": 1,
+        "claims": 0,
+        "rounds": 0,
+        "sources": 6
+      },
+      "errors": [],
+      "ok": true,
+      "scope": "Structural integrity only; no source-truth, rights, independence, or deployment certification.",
+      "verified_files": 1
+    },
+    "additional_checks": [
+      "Private narrative, title, internal-count field, and private content hash absent from both public outputs.",
+      "No private retained artifact.",
+      "Coverage, publication failure, absent push receipt, and empty graph-claim/round arrays preserved.",
+      "Four original non-held file hashes rechecked against the supplied packet."
+    ],
+    "independent_review": false
+  }
+}

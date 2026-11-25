@@ -1,0 +1,91 @@
+{
+  "schema_version": "olympus-archive/1",
+  "visibility": "public",
+  "test_fixture": true,
+  "artifacts": [
+    {
+      "id": "a1",
+      "path": "source.txt",
+      "sha256": "752f4d6fae030b77f76fbe3bb6be26bfb8909ea8aba944c8190a3d87f3ca5d4f",
+      "visibility": "public"
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "family": "synthetic-origin-1",
+      "origin_type": "original",
+      "availability": "retained",
+      "artifact_id": "a1",
+      "eligibility": "synthetic",
+      "privacy": "public",
+      "rights": "permitted",
+      "holds": [
+        "SYNTHETIC_FIXTURE_ONLY"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c1",
+      "statement": "A fictional memorandum describes a planned allocation.",
+      "subject": "Fictional issuer A",
+      "predicate": "planned_allocation_for",
+      "object": "Fictional recipient B",
+      "identity_status": "unresolved",
+      "financial_stage": "proposed",
+      "status": "review_pending",
+      "holds": [
+        "SYNTHETIC_FIXTURE_ONLY"
+      ],
+      "limitations": [
+        "Synthetic exercise; no empirical claim."
+      ],
+      "public_graph": false,
+      "date_basis": {
+        "kind": "document",
+        "value": "2026-01-01",
+        "explanation": "Fictional document date; no event date is known."
+      },
+      "counter_evidence": {
+        "status": "not_searched",
+        "items": [],
+        "coverage": "Synthetic exercise only."
+      },
+      "what_would_change_my_mind": "An executed instrument and independently reviewed receipt would distinguish commitment from payment.",
+      "evidence": [
+        {
+          "source_id": "s1",
+          "locator": "line 1",
+          "financial_stage": "proposed"
+        }
+      ],
+      "source_family_count": 1,
+      "observations": [
+        {
+          "name": "cash_paid",
+          "state": "unknown",
+          "value": null
+        }
+      ]
+    }
+  ],
+  "rounds": [
+    {
+      "id": "r1",
+      "owner": "synthetic-worker",
+      "skill_version": "test-1.0.0",
+      "question": "Can a held synthetic record remain archived without graph admission?",
+      "input_artifact_ids": [
+        "a1"
+      ],
+      "output_artifact_ids": [],
+      "events": [
+        {
+          "state": "planned",
+          "at": "2026-01-01T00:00:00Z"
+        }
+      ]
+    }
+  ]
+}

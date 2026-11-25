@@ -1,0 +1,14 @@
+interface:
+  display_name: Olympus Evidence Rounds
+  short_description: Run source-led research and measured skill rounds
+  default_prompt: Use $olympus-evidence-rounds to run a bounded Olympus research round
+    and preserve its evidence and review receipts.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

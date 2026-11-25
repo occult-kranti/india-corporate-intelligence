@@ -1,0 +1,82 @@
+{
+  "schema_version": "olympus-validation/1",
+  "recorded_at": "2026-11-25T07:25:57.258033+00:00",
+  "manifest_sha256": "093894f807b09e3d36ac09fd549a97b10344b19e7e58d2ebc61b943575d9ba0e",
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "scripts/olympus/build_manifest.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"written\": \"docs/olympus/archive-manifest.json\", \"artifact_count\": 113, \"source_count\": 114}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/olympus/build_manifest.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"artifact_count\": 113, \"mode\": \"check\", \"source_count\": 114, \"valid\": true}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/olympus/validate_archive.py",
+        "docs/olympus/archive-manifest.json",
+        "--root",
+        "."
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"counts\": {\n    \"artifacts\": 113,\n    \"claims\": 0,\n    \"rounds\": 0,\n    \"sources\": 114\n  },\n  \"errors\": [],\n  \"ok\": true,\n  \"scope\": \"Structural integrity only; no source-truth, rights, independence, or deployment certification.\",\n  \"verified_files\": 113\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "scripts/olympus",
+        "-p",
+        "test_*.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_backward_event_time_is_rejected (test_validate_archive.ArchiveValidationTests.test_backward_event_time_is_rejected) ... ok\ntest_blocker_requires_an_explanation (test_validate_archive.ArchiveValidationTests.test_blocker_requires_an_explanation) ... ok\ntest_claim_hold_cannot_be_silently_lifted (test_validate_archive.ArchiveValidationTests.test_claim_hold_cannot_be_silently_lifted) ... ok\ntest_commitment_to_payment_relabel_is_rejected (test_validate_archive.ArchiveValidationTests.test_commitment_to_payment_relabel_is_rejected) ... ok\ntest_deployment_cannot_skip_review_and_push (test_validate_archive.ArchiveValidationTests.test_deployment_cannot_skip_review_and_push) ... ok\ntest_duplicate_ids_are_rejected (test_validate_archive.ArchiveValidationTests.test_duplicate_ids_are_rejected) ... ok\ntest_empty_source_cannot_enter_graph (test_validate_archive.ArchiveValidationTests.test_empty_source_cannot_enter_graph) ... ok\ntest_full_archive_round_does_not_imply_deployment (test_validate_archive.ArchiveValidationTests.test_full_archive_round_does_not_imply_deployment) ... ok\ntest_hash_tampering_is_detected (test_validate_archive.ArchiveValidationTests.test_hash_tampering_is_detected) ... ok\ntest_held_synthetic_archive_is_valid_without_graph_admission (test_validate_archive.ArchiveValidationTests.test_held_synthetic_archive_is_valid_without_graph_admission) ... ok\ntest_incomplete_counter_evidence_cannot_be_recorded_complete (test_validate_archive.ArchiveValidationTests.test_incomplete_counter_evidence_cannot_be_recorded_complete) ... ok\ntest_locator_is_required (test_validate_archive.ArchiveValidationTests.test_locator_is_required) ... ok\ntest_malformed_enum_is_rejected_without_interpretation (test_validate_archive.ArchiveValidationTests.test_malformed_enum_is_rejected_without_interpretation) ... ok\ntest_metadata_only_rights_do_not_allow_raw_source_copy (test_validate_archive.ArchiveValidationTests.test_metadata_only_rights_do_not_allow_raw_source_copy) ... ok\ntest_missing_file_is_detected (test_validate_archive.ArchiveValidationTests.test_missing_file_is_detected) ... ok\ntest_missing_top_level_lists_are_not_assumed_empty (test_validate_archive.ArchiveValidationTests.test_missing_top_level_lists_are_not_assumed_empty) ... ok\ntest_mixed_dates_cannot_be_promoted_implicitly (test_validate_archive.ArchiveValidationTests.test_mixed_dates_cannot_be_promoted_implicitly) ... ok\ntest_nonboolean_public_graph_is_rejected (test_validate_archive.ArchiveValidationTests.test_nonboolean_public_graph_is_rejected) ... ok\ntest_parent_traversal_is_rejected (test_validate_archive.ArchiveValidationTests.test_parent_traversal_is_rejected) ... ok\ntest_pending_claim_cannot_enter_graph (test_validate_archive.ArchiveValidationTests.test_pending_claim_cannot_enter_graph) ... ok\ntest_private_artifact_is_rejected_from_public_manifest (test_validate_archive.ArchiveValidationTests.test_private_artifact_is_rejected_from_public_manifest) ... ok\ntest_private_chat_url_is_rejected_from_public_text (test_validate_archive.ArchiveValidationTests.test_private_chat_url_is_rejected_from_public_text) ... ok\ntest_private_source_bytes_are_blocked_even_without_graph_admission (test_validate_archive.ArchiveValidationTests.test_private_source_bytes_are_blocked_even_without_graph_admission) ... ok\ntest_private_source_cannot_enter_graph (test_validate_archive.ArchiveValidationTests.test_private_source_cannot_enter_graph) ... ok\ntest_receipt_is_required_for_completed_stage (test_validate_archive.ArchiveValidationTests.test_receipt_is_required_for_completed_stage) ... ok\ntest_rendering_gate_is_independent_of_source_gate (test_validate_archive.ArchiveValidationTests.test_rendering_gate_is_independent_of_source_gate) ... ok\ntest_source_family_mirror_is_not_second_origin (test_validate_archive.ArchiveValidationTests.test_source_family_mirror_is_not_second_origin) ... ok\ntest_source_hold_cannot_be_silently_lifted (test_validate_archive.ArchiveValidationTests.test_source_hold_cannot_be_silently_lifted) ... ok\ntest_symlink_escape_is_rejected (test_validate_archive.ArchiveValidationTests.test_symlink_escape_is_rejected) ... ok\ntest_synthetic_source_cannot_enter_graph (test_validate_archive.ArchiveValidationTests.test_synthetic_source_cannot_enter_graph) ... ok\ntest_uncleared_rights_cannot_enter_graph (test_validate_archive.ArchiveValidationTests.test_uncleared_rights_cannot_enter_graph) ... ok\ntest_unknown_date_requires_null (test_validate_archive.ArchiveValidationTests.test_unknown_date_requires_null) ... ok\ntest_unknown_false_is_not_a_negative_finding (test_validate_archive.ArchiveValidationTests.test_unknown_false_is_not_a_negative_finding) ... ok\ntest_unknown_origin_cannot_enter_graph (test_validate_archive.ArchiveValidationTests.test_unknown_origin_cannot_enter_graph) ... ok\ntest_unknown_rights_do_not_allow_raw_source_copy (test_validate_archive.ArchiveValidationTests.test_unknown_rights_do_not_allow_raw_source_copy) ... ok\ntest_unknown_zero_is_not_a_known_measurement (test_validate_archive.ArchiveValidationTests.test_unknown_zero_is_not_a_known_measurement) ... ok\ntest_unretained_source_cannot_claim_retained_bytes (test_validate_archive.ArchiveValidationTests.test_unretained_source_cannot_claim_retained_bytes) ... ok\n\n----------------------------------------------------------------------\nRan 37 tests in 0.009s\n\nOK\n"
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/olympus/check_baseline.py"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"valid\": true,\n  \"baseline_commit\": \"0d28d3c52dbf03cf64c0930ddcc3039a8e99579d\",\n  \"files_checked\": 3498,\n  \"bytes_checked\": 505278110,\n  \"failures\": [],\n  \"scope\": \"Existing tracked bytes only; not application execution, source truth or live deployment.\"\n}\n",
+      "stderr": ""
+    }
+  ],
+  "scope": "Archive integrity, structural regression and pre-existing repository byte preservation. No application/browser/primary-case verification or deployment.",
+  "independent_integration_review": "docs/olympus/rounds/round-03/integration-review.md",
+  "review_resolution": "IR-01 closed by adjacent fixture locator maps; frozen exercise outputs unchanged.",
+  "navigation_check": {
+    "authored_relative_links_checked": 185,
+    "broken": 0,
+    "scope": "New authored navigation; original historical and frozen worker links preserved with fixture maps."
+  },
+  "targeted_privacy_scan": {
+    "recorded_at": "2026-11-25T07:26:49.995776+00:00",
+    "text_code_svg_files": 111,
+    "findings": [],
+    "scope": "Private ChatGPT project/chat URLs and identifiers, common GitHub token formats and private-key markers. This is not a complete privacy/rights certification."
+  },
+  "whitespace_review": {
+    "exit_code": 2,
+    "interpretation": "Markdown hard-break spaces in frozen worker reports and an original handbook trailing blank line are retained to preserve exact reported bytes. No code whitespace defect was identified.",
+    "output": "docs/olympus/archive/2026-11-25/recovered-texts/Olympus-Research-Team-Handbook-2026-10-16.md:381: new blank line at EOF.\ndocs/olympus/methods/methods-review.md:3: trailing whitespace.\n+Version: 0.1.0-candidate  \ndocs/olympus/methods/methods-review.md:4: trailing whitespace.\n+Prepared: 2026-11-25, 01:46 EST / 06:46 UTC  \ndocs/olympus/methods/methods-review.md:5: trailing whitespace.\n+Owner: methods_sources workstream; root owns integration and publication.  \ndocs/olympus/methods/methods-review.md:39: trailing whitespace.\n+**Outputs:** coverage manifest, source register, release-precedence table and gap queue.  \ndocs/olympus/methods/methods-review.md:40: trailing whitespace.\n+**Gate:** every claimed recovered artifact has a readable path/ref and receipt; all known missing items have explicit status and next action. Coverage denominators refer to the known inventory only.  \ndocs/olympus/methods/methods-review.md:51: trailing whitespace.\n+**Outputs:** claim review decisions, rejected-join register, corrections and a narrowly scoped accepted-subset manifest.  \ndocs/olympus/methods/methods-review.md:52: trailing whitespace.\n+**Gate:** no unreviewed assertion acquires factual-graph eligibility; subset acceptance changes only the reviewed scope.  \ndocs/olympus/methods/methods-review.md:63: trailing whitespace.\n+**Outputs:** integrated archive, versioned skill/role files, measured exercise results, activity snapshot, release checkpoint and remote verification.  \ndocs/olympus/methods/methods-review.md:64: trailing whitespace.\n+**Gate:** report only states with observed receipts; an unresolved blocker has a precise next action.  \ndocs/olympus/methods/scope-review.md:3: trailing whitespace.\n+Version: 0.1.0  \ndocs/olympus/methods/scope-review.md:4: trailing whitespace.\n+Observed: 2026-11-25, 01:53 EST / 06:53 UTC  \ndocs/olympus/methods/scope-review.md:5: trailing whitespace.\n+Reviewer: methods_sources; integration owner: root.  \ndocs/olympus/rounds/round-02/exercise-archive/result.md:3: trailing whitespace.\n+**Prepared:** 2026-11-25T07:01:38Z  \ndocs/olympus/rounds/round-02/exercise-archive/result.md:4: trailing whitespace.\n+**Scope:** The five files in the supplied archive exercise packet only.  \ndocs/olympus/rounds/round-03/integration-review.md:3: trailing whitespace.\n+Reviewed at: 2026-11-25T07:16:39.495628+00:00  \ndocs/olympus/rounds/round-03/integration-review.md:4: trailing whitespace.\n+Reviewer: `/root/archive_audit`  \ndocs/olympus/rounds/round-03/integration-review.md:5: trailing whitespace.\n+Integration owner: root  \n"
+  }
+}

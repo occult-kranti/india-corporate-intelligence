@@ -1,0 +1,54 @@
+{
+  "started_at": "2026-11-25T06:52:17.507594+00:00",
+  "finished_at": "2026-11-25T06:52:17.646053+00:00",
+  "python": "3.12.14",
+  "regression_tests": 37,
+  "passed": 37,
+  "failed": 0,
+  "skipped": 0,
+  "scope": "Synthetic structural regression and fixture CLI only; not a source-truth or deployment certification.",
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "-v",
+        "test_validate_archive.py"
+      ],
+      "exit_code": 0,
+      "output_path": "receipts/regression-tests.txt",
+      "output_sha256": "3ff90d53d2d745adbf28897bfd6e8a2b213fc7c462e66052f21db57bbca666c7"
+    },
+    {
+      "command": [
+        "python3",
+        "validate_archive.py",
+        "fixtures/archive.json",
+        "--root",
+        "fixtures"
+      ],
+      "exit_code": 0,
+      "output_path": "receipts/fixture-cli.json",
+      "output_sha256": "c02ac9403c92479df33c63dd9821eb858f74a8b558d4a557ce264b8010166cd2"
+    }
+  ],
+  "tested_files": [
+    {
+      "path": "validate_archive.py",
+      "sha256": "bd12a9cbc688820df255c24c22288208a81edaff27380227074b40df0e86c3c4"
+    },
+    {
+      "path": "test_validate_archive.py",
+      "sha256": "1c518f61d32ab2f0e214101409581302775e6d7ad9dde6fb736ef33a56ba0544"
+    },
+    {
+      "path": "fixtures/archive.json",
+      "sha256": "433f0126fce2b31db51e6d1e8758d5361bde51545134e1d0f10cb14829d1fe79"
+    },
+    {
+      "path": "fixtures/source.txt",
+      "sha256": "752f4d6fae030b77f76fbe3bb6be26bfb8909ea8aba944c8190a3d87f3ca5d4f"
+    }
+  ]
+}

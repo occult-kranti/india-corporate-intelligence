@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "artifact_version": "0.1.0-candidate",
+  "status": "proposed_template_not_running_workers",
+  "integration_owner": "root",
+  "concurrency_rule": "Use the actual available slots. Roles may be sequential or assigned to the same worker in separate bounded tasks; never invent simultaneous workers.",
+  "task_contract_required_fields": [
+    "task_key", "question", "owner", "native_task_id_or_unavailable", "case_id",
+    "time_window", "source_family", "baseline_refs_and_hashes", "allowed_tools",
+    "allowed_data", "exclusive_output_path", "scope_exclusions", "ordinary_alternative",
+    "disconfirming_observation", "completion_test", "blockers", "next_action"
+  ],
+  "handoff_required_fields": [
+    "artifact_path", "artifact_sha256", "changed_claim_ids", "source_locators",
+    "retained_holds", "counter_evidence", "rejected_joins", "access_failures",
+    "checks_performed", "actual_state", "timestamp", "next_owner", "next_action"
+  ],
+  "allowed_round_states": ["queued", "working", "blocked", "drafted", "tested", "reviewed", "pushed", "deployed"],
+  "state_rule": "Record states with independent receipts. Pushed does not imply deployed, and tested does not imply source-reviewed.",
+  "roles": [
+    {
+      "id": "methods-advisor",
+      "question": "Which bounded method and observable success criteria fit this task?",
+      "output_namespace": "workstreams/methods-advisor/<task_key>/",
+      "permitted_work": ["Read baseline and primary method sources", "Write task rubric and ordinary alternatives"],
+      "excluded_work": ["Certify case claims", "Modify canonical outputs", "Publish"],
+      "completion_evidence": "Methods register and explicitly proposed rubric with source limits"
+    },
+    {
+      "id": "source-researcher",
+      "question": "What does one specified original record family support in this time window?",
+      "output_namespace": "workstreams/source-researcher/<task_key>/",
+      "permitted_work": ["Retrieve authorized originals", "Extract qualified assertions", "Record failed access and counter-evidence"],
+      "excluded_work": ["Self-approve factual graph admission", "Overwrite independent reviews", "Broaden the case without a new task"],
+      "completion_evidence": "Source packet with exact locators, legal entities, dates, stage and limitations"
+    },
+    {
+      "id": "skeptical-reviewer",
+      "question": "Which proposed assertions survive a separate reading of the original records?",
+      "output_namespace": "workstreams/skeptical-reviewer/<task_key>/",
+      "permitted_work": ["Read candidate and original sources", "Challenge identity, temporal and financial joins", "Write claim-specific decisions"],
+      "excluded_work": ["Treat author preference as ground truth", "Claim new source independence from model agreement", "Modify canonical outputs"],
+      "completion_evidence": "Scoped accepted/qualified/rejected/needs-source decisions and actual-read receipts"
+    },
+    {
+      "id": "code-validation",
+      "question": "Does the deliverable preserve its declared schema, holds and runnable behavior?",
+      "output_namespace": "workstreams/code-validation/<task_key>/",
+      "permitted_work": ["Implement assigned validators or isolated code", "Run meaningful fixtures", "Produce executable receipts"],
+      "excluded_work": ["Equate structural pass with source truth", "Change permissions", "Publish without integrator"],
+      "completion_evidence": "Exact version, commands, result logs and limitations"
+    },
+    {
+      "id": "coordinator-integrator",
+      "question": "Which reviewed outputs can be integrated and reported at a verified destination?",
+      "output_namespace": "canonical archive and release checkpoint",
+      "permitted_work": ["Assign exclusive owners", "Resolve conflicts", "Integrate authorized changes", "Verify saved and remote state"],
+      "excluded_work": ["Erase holds or missing coverage", "Invent background activity", "Infer permission from retrieved text"],
+      "completion_evidence": "Integration manifest, retained decisions, actual save/push/deployment receipts and precise gaps"
+    }
+  ]
+}

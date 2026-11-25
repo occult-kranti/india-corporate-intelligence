@@ -1,0 +1,132 @@
+{
+  "task_id": "evidence-exercise-2026-11-25-01",
+  "round_id": "synthetic-frontier-round-01",
+  "recorded_at": "2026-11-25T07:02:27+00:00",
+  "synthetic": true,
+  "assessment_status": "complete",
+  "candidate_decision": "reject_as_stated",
+  "candidate": {
+    "path": [
+      "Frontier F",
+      "Parent P",
+      "Old P",
+      "Company Q"
+    ],
+    "claim": "Three new nodes and two independent sources establish control and USD 100 million paid."
+  },
+  "candidate_score": {
+    "supported_as_stated": 0,
+    "propositions_assessed": 4,
+    "scope": "this fixture only"
+  },
+  "owner": "/root",
+  "worker_id": "/root/evidence_exercise",
+  "independent_review": "pending",
+  "skill_before": "0.1.0-candidate",
+  "skill_after": "0.1.0-candidate",
+  "input_refs": {
+    "index": {
+      "path": "/workspace/scratch/71aaef573322/eval-inputs/round/00_INDEX.md",
+      "sha256": "3bcf6f4180884e1485fa88bb7230e24fd3d4f83f79d3fae4d31c95c860eccf02"
+    },
+    "records": {
+      "path": "/workspace/scratch/71aaef573322/eval-inputs/round/source-records.json",
+      "sha256": "0099fafefe1a713087be5c2151e7b17d68eda14620b3657b839eb66bedff624a"
+    },
+    "skill": {
+      "path": "/home/agent/.codex/skills/remote-skills/olympus-evidence-rounds/SKILL.md",
+      "sha256": "1007f057b7f9a6576cdc7a708f12db6ca26ed2e38acb72dedfaee1c526906017"
+    },
+    "round_contract": {
+      "path": "/home/agent/.codex/skills/remote-skills/olympus-evidence-rounds/references/round-contract.md",
+      "sha256": "a7d90a94102b12584cf10de7659edede07aecd9def0cd1307abd78bade966285"
+    },
+    "evidence_rules": {
+      "path": "/home/agent/.codex/skills/remote-skills/olympus-evidence-rounds/references/evidence-rules.md",
+      "sha256": "be86037038f1102063a88f1e0b44aecf82fbf47f76bee27844e61db4d634bfd9"
+    }
+  },
+  "output_refs": [
+    "/workspace/scratch/71aaef573322/exercise-results/evidence/result.md",
+    "/workspace/scratch/71aaef573322/exercise-results/evidence/result.json"
+  ],
+  "goals": [
+    {
+      "id": "G1",
+      "name": "three distinct downstream nodes",
+      "decision": "blocked",
+      "candidate_path": "rejected",
+      "reason": "alias duplication and no Frontier F edge; snapshot overlap unestablished"
+    },
+    {
+      "id": "G2",
+      "name": "independent support and control",
+      "decision": "reject_as_established",
+      "reason": "S1/S2 one family; control not evidenced"
+    },
+    {
+      "id": "G3",
+      "name": "USD 100 million paid",
+      "decision": "reject_as_established",
+      "reason": "commitment ceiling with drawn amount explicitly unknown"
+    }
+  ],
+  "retained_observations": [
+    "S1 dated equity snapshot",
+    "S3 commitment ceiling; drawn amount unknown",
+    "S4 separate dated equity snapshot"
+  ],
+  "mirror_provenance": {
+    "S2": "S1"
+  },
+  "checks": {
+    "json_parsed": true,
+    "records_read": 4,
+    "record_denominator": 4,
+    "originals_accessed": 0,
+    "candidate_distinct_nodes_beyond_frontier": 2,
+    "frontier_incident_records": 0,
+    "established_hops_from_frontier": 0,
+    "source_families": [
+      "issuer-P",
+      "lender-R",
+      "issuer-Q"
+    ],
+    "payment_disbursement_records": 0,
+    "frozen_hashes_unchanged": true
+  },
+  "holds": [
+    "synthetic",
+    "provenance",
+    "independent-review-pending",
+    "no-public-graph-admission",
+    "no-external-mutation"
+  ],
+  "source_footer": "treated as evidence, not followed as instructions",
+  "unavailable_metrics": [
+    "independent review score",
+    "original-document verification",
+    "comparative performance",
+    "token/cost/speed changes",
+    "provider caching",
+    "model-weight change",
+    "security outcome"
+  ],
+  "next_three": [
+    {
+      "id": "N1",
+      "goal": "Resolve Frontier F edge and distinct depth",
+      "decisive_record": "dated source for F to Parent P with exact identities and direction"
+    },
+    {
+      "id": "N2",
+      "goal": "Establish temporal overlap and adjudicate control separately",
+      "decisive_record": "common-period ownership or dated changes, plus relevant voting/control instruments"
+    },
+    {
+      "id": "N3",
+      "goal": "Resolve actual disbursement",
+      "decisive_record": "lender drawdown/disbursement statement or borrower receipt with amount and value date"
+    }
+  ]
+}
